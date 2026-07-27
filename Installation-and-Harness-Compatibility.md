@@ -35,7 +35,9 @@ Start a new Codex task after rendering. Codex plugin manifests do not register c
 
 ## Cursor
 
-**Status: `BLOCKED_EXTERNAL` for the public marketplace.** The v3.0.0 packaging is ready, but it is not publicly listed. `/add-plugin epistemic-skills` becomes valid only after Cursor lists it. Until then, use a local tagged checkout or a Cursor Teams/Enterprise team-marketplace import.
+**Public marketplace:** the v3.0.0 packaging is ready, but the plugin is not publicly listed, so `/add-plugin epistemic-skills` is unavailable until Cursor lists it. Until then, use a local tagged checkout or a Cursor Teams/Enterprise team-marketplace import.
+
+**Behavioral evidence:** separately, the retained Cursor behavioral/runtime evaluation epoch remains `BLOCKED_EXTERNAL`; that status describes only the retained evaluation evidence.
 
 ```powershell
 git clone --depth 1 --branch v3.0.0 https://github.com/ZMS-Labs/epistemic-skills.git .\epistemic-skills-v3.0.0

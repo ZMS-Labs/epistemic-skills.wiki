@@ -40,7 +40,9 @@ Run Continuity Verify before taking the next load-bearing action. Re-anchor clai
 
 ## Cursor says `/add-plugin epistemic-skills` cannot find the plugin
 
-This is expected in v3.0.0: public marketplace availability is `BLOCKED_EXTERNAL`. Use a tagged local install or a Teams/Enterprise team marketplace import. Do not report public-marketplace support until Cursor lists the plugin.
+This is expected in v3.0.0: the plugin is not publicly listed, so the public marketplace path is unavailable. Use a tagged local install or a Teams/Enterprise team marketplace import. Do not report public-marketplace support until Cursor lists the plugin.
+
+Separately, the retained Cursor behavioral/runtime evaluation epoch remains `BLOCKED_EXTERNAL`; that label applies only to the retained evaluation evidence.
 
 ## Does the release prove the skills are better across every provider?
 

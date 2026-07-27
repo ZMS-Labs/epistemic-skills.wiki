@@ -21,7 +21,9 @@ Highlights:
 
 ### Compatibility baseline
 
-There is no earlier tagged compatibility baseline. Replace untagged installations rather than layering copies, reload/start a fresh task, and rerun the Codex Gauntlet role renderer from the v3.0.0 cache path. Cursor public-marketplace availability is not part of this release and remains `BLOCKED_EXTERNAL`.
+There is no earlier tagged compatibility baseline. Replace untagged installations rather than layering copies, reload/start a fresh task, and rerun the Codex Gauntlet role renderer from the v3.0.0 cache path. The Cursor plugin is not publicly listed, so public-marketplace installation is unavailable.
+
+Separately, the retained Cursor behavioral/runtime evaluation epoch remains `BLOCKED_EXTERNAL`; that status describes only the retained evaluation evidence.
 
 ### Honest release boundaries
 
