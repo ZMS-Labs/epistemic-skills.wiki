@@ -79,7 +79,7 @@ Machine-readable outputs carry a versioned schema, for example `formal-rigor-rec
 
 ### 3. Handoff receipt contract
 
-The shared [`handoff-receipt@1`](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/contracts/README.md) envelope binds identity, well-formedness, provenance, and a validity window. Its stdlib verifier checks the envelope only.
+The shared [`handoff-receipt@1`](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/contracts/README.md) is a **producer self-issued declaration** carrying identity and provenance metadata, artifact and producer hash bindings, and a validity window. Its stdlib verifier establishes schema/hash binding and envelope well-formedness only. It does **not** authenticate origin, certify authorship, or establish the truth of self-reported provenance or other declared fields.
 
 A receipt never attests:
 
@@ -87,7 +87,7 @@ A receipt never attests:
 - independence achieved; or
 - freshness beyond the declared validity window.
 
-Unknown predicates fail closed. A stale judgment-bearing artifact becomes envelope-only until the freshness-sensitive judgment is re-established. This is intentionally weaker than a signature or third-party attestation.
+Unknown predicates fail closed. A stale judgment-bearing artifact becomes envelope-only until the freshness-sensitive judgment is re-established. Hash-binding declared provenance is not provenance authentication; the receipt remains intentionally weaker than a signature or third-party attestation.
 
 ### 4. Runtime contract
 

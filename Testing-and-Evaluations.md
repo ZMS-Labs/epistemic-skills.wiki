@@ -59,7 +59,7 @@ The continuity step scores committed skilled, baseline, and parody runs with exp
 
 ## Local command map
 
-Run checks from the repository root with Python 3.12-compatible stdlib behavior.
+The blocks below reproduce every command in the released v3.0.0 `stdlib-checks` job. Run them from the repository root with Python 3.12-compatible stdlib behavior. The shell-function and compilation blocks are the exact Ubuntu/Bash workflow form.
 
 ```powershell
 python plugins/epistemic-skills/skills/using-epistemic-skills/evals/epistemic-flexibility/run_tests.py
@@ -68,17 +68,76 @@ python plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportional
 python plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality/blinded/tests/run_tests.py
 python plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/tests/run_tests.py
 python plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/tests/test_focused.py
+python plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/tests/test_live_runner.py
+python plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/tests/test_posthoc_diagnostic.py
 python plugins/epistemic-skills/skills/evidence-locked-uat/evals/triage/tests/run_tests.py
 python plugins/epistemic-skills/skills/decision-ledger/evals/proportionality/tests/run_tests.py
 python plugins/epistemic-skills/skills/outsource/tests/run_tests.py
+```
+
+The continuity step has both expected-pass and expected-fail arms. An expected failure that exits zero is itself a suite failure:
+
+```bash
+score=plugins/epistemic-skills/skills/continuity-verify/evals/resume-fixtures/score.py
+results=plugins/epistemic-skills/skills/continuity-verify/evals/resume-fixtures/results
+expect_pass() {
+  python "$score" --results-dir "$1"
+}
+expect_fail() {
+  if python "$score" --results-dir "$1"; then
+    echo "expected scorer failure for $1" >&2
+    exit 1
+  fi
+}
+expect_pass "$results/skilled/run-1"
+expect_pass "$results/skilled/run-2"
+expect_pass "$results/skilled/run-3"
+expect_fail "$results/baseline/run-1"
+expect_pass "$results/baseline/run-2"
+expect_fail "$results/baseline/run-3"
+expect_fail "$results/parody/run-1"
+```
+
+Then run the DCO policy tests and the released compilation surface:
+
+```bash
+python .github/scripts/test_check_dco.py
+python -m py_compile \
+  .github/scripts/check_json_artifacts.py \
+  plugins/epistemic-skills/skills/using-epistemic-skills/evals/epistemic-flexibility/validate_trace.py \
+  plugins/epistemic-skills/skills/using-epistemic-skills/evals/epistemic-flexibility/run_tests.py \
+  plugins/epistemic-skills/skills/using-epistemic-skills/evals/epistemic-flexibility/behavioral/score_behavior.py \
+  plugins/epistemic-skills/skills/using-epistemic-skills/evals/epistemic-flexibility/behavioral/run_tests.py \
+  plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality/score.py \
+  plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality/run_tests.py \
+  plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality/blinded/runner.py \
+  plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality/blinded/tests/run_tests.py \
+  plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/score.py \
+  plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/tests/run_tests.py \
+  plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/tests/test_focused.py \
+  plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/tests/test_live_runner.py \
+  plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/posthoc_diagnostic.py \
+  plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/tests/test_posthoc_diagnostic.py \
+  plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/run_live.py \
+  plugins/epistemic-skills/skills/applying-formal-rigor/validate_record.py \
+  plugins/epistemic-skills/skills/evidence-locked-uat/evals/triage/score.py \
+  plugins/epistemic-skills/skills/evidence-locked-uat/evals/triage/tests/run_tests.py \
+  plugins/epistemic-skills/skills/decision-ledger/evals/proportionality/score.py \
+  plugins/epistemic-skills/skills/decision-ledger/evals/proportionality/tests/run_tests.py \
+  plugins/epistemic-skills/skills/decision-ledger/reference/validate_examples.py
+```
+
+Finish with the committed-data, example, and shared-mechanics checks:
+
+```powershell
+python .github/scripts/check_json_artifacts.py
+python plugins/epistemic-skills/skills/decision-ledger/reference/validate_examples.py
 python plugins/epistemic-skills/contracts/verify_receipt.py --self-test
 python plugins/epistemic-skills/skills/evidence-locked-uat/scripts/judge.py --self-test
 python plugins/epistemic-skills/skills/gauntlet/tests/run_tests.py
-python .github/scripts/check_json_artifacts.py
-python .github/scripts/test_check_dco.py
 ```
 
-The workflow is the authoritative list for a release snapshot; commands can be added or removed on `main`. Compare local results with the exact candidate commit's workflow, not with this unversioned page.
+This reproduces the released stdlib workflow only. It is **not** the complete release gate: DCO on the authored commit range, exact-head CodeQL, full-history gitleaks with its positive control, provenance/review, live support-tier checks, final Gauntlet, and publication-identity assertions remain separate. Commands can be added or removed on `main`; compare a future candidate with its exact revision's workflow, not with this unversioned page.
 
 ## How to choose the verification depth
 

@@ -83,7 +83,7 @@ Behavioral and diagnostic records should retain:
 - independent-review boundary; and
 - release-credit status.
 
-A local tree hash identifies retained local evidence but does not make it committed release evidence. A self-issued handoff receipt proves envelope properties only, not verdict truth or independence.
+A local tree hash identifies retained local evidence but does not make it committed release evidence. A handoff receipt is a producer self-issued declaration: its verifier establishes schema/hash binding and envelope well-formedness only, not origin/authenticity, the truth of self-reported provenance, verdict truth, or independence.
 
 ## Supply-chain discipline
 
