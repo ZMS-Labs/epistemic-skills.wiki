@@ -14,7 +14,7 @@ It drafts and, with explicit consent, may start a persistent goal. It does not e
 
 - The user explicitly asks to create, define, refine, write, or start a goal.
 - The user asks what would count as done or requests a durable objective, proof standard, scope boundary, blocker policy, stop rule, or optional budget.
-- Extended work needs a persistent completion contract before execution.
+- The user explicitly asks to define a persistent completion contract for extended work before execution.
 
 Classify the goal as `performance` when the path and outcome are sufficiently understood, `learning-first` when investigation must unlock a later performance goal, or `not goal-ready` when materially different outcomes remain unresolved.
 

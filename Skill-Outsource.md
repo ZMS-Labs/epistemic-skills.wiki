@@ -21,7 +21,6 @@ The context-erasure test is decisive: if the originating conversation vanished, 
 - Dispatching an ordinary same-harness subagent with no requested durable external relay.
 - The target is expected to infer context by browsing the repo without a map.
 - You intend to perform or certify the outsourced work yourself inside this skill.
-- The packet is only local, uncommitted, unpushed, mutable-branch-addressed, inaccessible, secret-bearing, or dependent on hidden chat context.
 
 ## Inputs and prerequisites
 
@@ -48,8 +47,9 @@ The target returns `outsource-relay@1` with work ID, based-on commit, honest sta
 
 ## Boundaries and failure modes
 
+- A local, uncommitted, unpushed, or mutable-branch-addressed packet is a preparation state, not a do-not-use condition. Continue the workflow and do not emit `READY` until the packet exists at an exact pushed commit.
 - `READY` requires committed, pushed, target-readable GitHub state at the exact commit.
-- Hidden attachments, credentials, local paths, conflicting requirements, or unobservable completion yield `BLOCKED`.
+- An inaccessible target, secret-bearing packet, hidden chat or attachments, credentials, local-only paths, conflicting requirements, or unobservable completion yields `BLOCKED`.
 - Missing authority for destructive, publishing, financial, security-sensitive, or external action yields `BLOCKED`.
 - A giant pasted prompt is not a substitute for a durable packet.
 - Target-reported tests are not completion proof until origin re-verifies them.
