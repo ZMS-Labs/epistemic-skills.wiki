@@ -18,7 +18,13 @@ Do not pretend the missing runtime primitive exists. Gauntlet needs exact-role, 
 
 ## Research connectors or the durable library are unavailable
 
-Evidence Research requires the Consensus + Scite + Zotero/equivalent triad for its full contract. State which layer is missing and what evidence limitation follows; do not substitute general search or a single internal document for the triad. At a load-bearing boundary, hold, escalate, or use only a bounded reversible probe.
+Evidence Research requires the Consensus + Scite + Zotero/equivalent triad for its full contract. State the missing layer and its label; do not substitute general search or a single internal document for the triad.
+
+- **No Scite:** run Consensus + Zotero and stamp each matrix row `reception: UNVERIFIED (Scite unavailable)`.
+- **No Consensus:** use Scite-led discovery (and label the loss of Consensus study-design filtering) plus Zotero holdings/deposit.
+- **No Zotero/equivalent:** run Consensus + Scite and stamp each matrix row `holdings: UNVERIFIED (Zotero unavailable)`; record `deposit: SKIPPED` and name the visible durability gap.
+
+Hold, escalate, or use a bounded reversible probe only when the qualified evidence cannot support the particular load-bearing premise the consumer needs.
 
 ## UAT returned `INCONCLUSIVE`
 

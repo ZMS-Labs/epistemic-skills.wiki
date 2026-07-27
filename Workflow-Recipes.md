@@ -41,7 +41,7 @@ See [Helix: Central Passage](Helix-Central-Passage) for the complete pairing map
 ## Research-backed design premise
 
 - **Entry decision:** A claim or decision needs verifiable scholarly evidence, or a Consensus, Scite, or Zotero/library tool call is about to occur.
-- **Sequence:** Run `evidence-research`: discover with Consensus, interrogate reception/retractions with Scite, check/deposit durable holdings with Zotero or an equivalent library.
+- **Sequence:** Run `evidence-research`: negotiate the live capabilities of all three layers, then check Zotero/equivalent holdings before rediscovery. Use Consensus for discovery, Scite for reception and retraction checks, and cross-validate the matrix across the engines and library. Only after selection, verification, and deduplication, deposit the final matrix papers into the durable library.
 - **Handoffs:** Pass qualified evidence into the consuming discipline, usually `applying-formal-rigor`; distinguish evidence limits from the resulting engineering judgment.
 - **Stop condition:** The premise is supported, qualified, refuted, or explicitly limited with provenance.
 - **Routine alternative:** A general web search, completed engineering-work claim, or one already-trusted internal lookup does not invoke this discipline.
