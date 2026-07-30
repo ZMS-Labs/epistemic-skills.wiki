@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.1.0
+> **Applies to:** epistemic-skills v3.2.0
 >
-> **Canonical source:** [released Open Questions source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.1.0/plugins/epistemic-skills/skills/open-questions/SKILL.md)
+> **Canonical source:** [released Open Questions source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.2.0/plugins/epistemic-skills/skills/open-questions/SKILL.md)
 
 # Open Questions
 
@@ -28,6 +28,10 @@ Every sibling discipline terminates on something other than exhaustion: sufficie
 
 **Cascade mode** fits decisions that beget decisions: a serial laddering interview, one question per message, where answers append announced follow-ups to the ledger.
 
+## Auto-fire scope (v3.2.0)
+
+The full walk-everything-to-empty contract belongs to explicit invocation only. When the skill fires on the narrow auto-trigger, the interview is fork-scoped: it walks only the triggering fork and the questions its answers directly open. If other material questions surface, exactly one closing offer covers them; a declined or unanswered offer defers each one — recorded in the exit stamp's coverage limits and captured in the environment's durable tracker with its best-guess default, never memory-only. The skill ships a deterministic eval battery (`evals/trigger-and-scope/`) with parody polarity controls for over-firing, scope creep, and lost deferrals.
+
 Modes may switch mid-run; the ledger is continuous across the switch.
 
 ## Termination
@@ -40,4 +44,4 @@ Exit emits the collection's canonical 4-field stamp — `subject.ref` (the gated
 
 ## Provenance
 
-The two-mode structure, serial one-per-message walk, and run-length stopping criterion are grounded in the elicitation and saturation literature (structured interviews as the most effective elicitation technique; laddering and probing for answer-begotten questions; base-size/run-length stopping criteria in place of naive exhaustion; late-battery quality decay motivating triage order). The cited evidence run is recorded in the released design spec: [2026-07-29-open-questions-design.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.1.0/docs/superpowers/specs/2026-07-29-open-questions-design.md).
+The two-mode structure, serial one-per-message walk, and run-length stopping criterion are grounded in the elicitation and saturation literature (structured interviews as the most effective elicitation technique; laddering and probing for answer-begotten questions; base-size/run-length stopping criteria in place of naive exhaustion; late-battery quality decay motivating triage order). The cited evidence run is recorded in the released design spec: [2026-07-29-open-questions-design.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.2.0/docs/superpowers/specs/2026-07-29-open-questions-design.md).
