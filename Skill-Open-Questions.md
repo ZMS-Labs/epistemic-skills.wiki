@@ -1,6 +1,8 @@
-> **Applies to:** epistemic-skills v3.2.0
+> **Applies to:** epistemic-skills v3.4.0
 >
-> **Canonical source:** [released Open Questions source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.2.0/plugins/epistemic-skills/skills/open-questions/SKILL.md)
+> **Canonical source:** [released Open Questions source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.4.0/plugins/epistemic-skills/skills/open-questions/SKILL.md)
+>
+> **v3.4.0 amendment:** 3.4.0 adds the frontier discipline for dependent docket items (ask only questions whose prerequisites are answered; recompute per round). The tagged SKILL.md is the sole contract; this page defers to it where they differ.
 
 # Open Questions
 

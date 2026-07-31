@@ -1,6 +1,8 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v3.4.0
 >
 > **Canonical source:** [released Evidence-Locked UAT source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/evidence-locked-uat/SKILL.md)
+>
+> **v3.4.0 amendment:** 3.4.0 adds two oracle-honesty rules (artifact existence is not render proof; an unread console/error channel is an unexercised oracle — relevant non-empty error sets are a hard FAIL) and the 3.3.0 acceptor comprehension gate. The tagged SKILL.md is the sole contract; this page defers to it where they differ.
 
 # Evidence-Locked UAT
 

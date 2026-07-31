@@ -1,6 +1,8 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v3.4.0
 >
 > **Canonical source:** [released Decision Ledger source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md)
+>
+> **v3.4.0 amendment:** 3.4.0 adds outcome reviews with the anti-hindsight boundary (prediction and result recorded as separate untouched facts; generalized lessons require operator approval) and prototype-finding capture. The tagged SKILL.md is the sole contract; this page defers to it where they differ.
 
 # Decision Ledger
 

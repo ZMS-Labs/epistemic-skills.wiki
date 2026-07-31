@@ -1,6 +1,8 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v3.4.0
 >
 > **Canonical source:** [released Gauntlet source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md)
+>
+> **v3.4.0 amendment:** 3.4.0 adds the revision-loop discipline (delta-scoped re-review of revised subjects; hard cap of three panels per subject lineage). The tagged SKILL.md is the sole contract; this page defers to it where they differ.
 
 # Gauntlet
 
