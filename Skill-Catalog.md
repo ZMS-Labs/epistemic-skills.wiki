@@ -4,7 +4,7 @@
 
 # Skill Catalog
 
-The released package has exactly eleven guides: the epistemic router, nine disciplines, and Helix. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
+The released package has exactly fourteen skills: the epistemic router, twelve disciplines, and Helix. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
 
 | Skill | Entry trigger | Purpose | Output | Guide |
 |---|---|---|---|---|
@@ -20,5 +20,7 @@ The released package has exactly eleven guides: the epistemic router, nine disci
 | `gauntlet` | High-stakes/irreversible decision, risky pre-merge, or high-stakes hard-to-verify claim | Multi-lens adversarial gate on a frozen subject | Conflict Ledger and computed GO/CONDITIONAL/NO-GO | [Guide](Skill-Gauntlet) |
 | `evidence-locked-uat` | Material UI acceptance claim or explicit UAT request | Blinded acceptance from evidence | Deterministic verdict and packet; `INCONCLUSIVE` stays inconclusive | [Guide](Skill-Evidence-Locked-UAT) |
 | `open-questions` | Operator asks an exhaustive one-by-one interview; un-best-guessable irreversible fork with operator present | Walk an append-allowed question ledger to empty | Emptied-or-parked ledger + 4-field stamp | [Guide](Skill-Open-Questions) |
+| `context-audit` | Explicit audit request; detected cross-layer instruction conflict; model-generation upgrade | Audit the assembled instruction context for conflicts, duplicates, and dead weight | Cut list as diff, conflict ledger, re-baseline watch; operator-gated apply | [Guide](Skill-Context-Audit) |
+| `agent-interface-design` | Authoring or modifying a tool schema, MCP surface, structured-output or dispatch contract another agent consumes | Encode constraints in interface structure, not prose or examples | Shipped interface + cold-consumer test evidence | [Guide](Skill-Agent-Interface-Design) |
 
-Routine work is not a thirteenth skill. It exits after a bounded check when it is reversible, local, directly checkable, and non-precedential. [Choosing a Skill](Choosing-a-Skill) and [Workflow Recipes](Workflow-Recipes) provide task-first routes.
+Routine work is not a fifteenth skill. It exits after a bounded check when it is reversible, local, directly checkable, and non-precedential. [Choosing a Skill](Choosing-a-Skill) and [Workflow Recipes](Workflow-Recipes) provide task-first routes.
