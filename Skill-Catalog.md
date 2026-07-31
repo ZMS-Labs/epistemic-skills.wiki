@@ -4,7 +4,7 @@
 
 # Skill Catalog
 
-The released package has exactly fourteen skills: the epistemic router, twelve disciplines, and Helix. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
+The released package has exactly seventeen skills: the epistemic router, fifteen disciplines, and Helix. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
 
 | Skill | Entry trigger | Purpose | Output | Guide |
 |---|---|---|---|---|
@@ -22,5 +22,8 @@ The released package has exactly fourteen skills: the epistemic router, twelve d
 | `open-questions` | Operator asks an exhaustive one-by-one interview; un-best-guessable irreversible fork with operator present | Walk an append-allowed question ledger to empty | Emptied-or-parked ledger + 4-field stamp | [Guide](Skill-Open-Questions) |
 | `context-audit` | Explicit audit request; detected cross-layer instruction conflict; model-generation upgrade | Audit the assembled instruction context for conflicts, duplicates, and dead weight | Cut list as diff, conflict ledger, re-baseline watch; operator-gated apply | [Guide](Skill-Context-Audit) |
 | `agent-interface-design` | Authoring or modifying a tool schema, MCP surface, structured-output or dispatch contract another agent consumes | Encode constraints in interface structure, not prose or examples | Shipped interface + cold-consumer test evidence | [Guide](Skill-Agent-Interface-Design) |
+| `wayfinding` | Large foggy effort with unresolved decisions; tickets encoding unmade decisions | Decompose by decisions, work the frontier, mint tickets only from fog-free regions | Decision map + tickets with the three-fact handoff | [Guide](Skill-Wayfinding) |
+| `throwaway-prototyping` | A live decision cheaper to resolve by a disposable build than by more argument | Build to answer one pre-registered question; capture the answer; dispose; never promote | Recorded answer; disposed prototype | [Guide](Skill-Throwaway-Prototyping) |
+| `intent-traced-merge` | Merge/rebase conflicts with non-trivial hunks; undocumented merge resolutions | Trace both sides to origins; preserve both intents or record the drop; verify against both | Merged result with per-hunk rulings, both-origin checks green | [Guide](Skill-Intent-Traced-Merge) |
 
-Routine work is not a fifteenth skill. It exits after a bounded check when it is reversible, local, directly checkable, and non-precedential. [Choosing a Skill](Choosing-a-Skill) and [Workflow Recipes](Workflow-Recipes) provide task-first routes.
+Routine work is not an eighteenth skill. It exits after a bounded check when it is reversible, local, directly checkable, and non-precedential. [Choosing a Skill](Choosing-a-Skill) and [Workflow Recipes](Workflow-Recipes) provide task-first routes.
