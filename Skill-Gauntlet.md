@@ -1,8 +1,10 @@
-> **Applies to:** epistemic-skills v3.4.0
+> **Applies to:** epistemic-skills v5.0.0
 >
-> **Canonical source:** [released Gauntlet source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md)
+> **Canonical source:** [released Gauntlet source](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md)
 >
 > **v3.4.0 amendment:** 3.4.0 adds the revision-loop discipline (delta-scoped re-review of revised subjects; hard cap of three panels per subject lineage). The tagged SKILL.md is the sole contract; this page defers to it where they differ.
+>
+> **v4.0.0 note:** gauntlet remains one of the eleven v4.0.0 skills, but sibling names this guide references were consolidated at v4.0.0 (2026-08-04): blindspot-pass → [recon](Skill-Recon)'s brief mode; applying-formal-rigor and evidence-research → [resolve](Skill-Resolve)'s derivation and literature instruments (an "Evidence Research matrix" is now the literature instrument's claim-evidence matrix). See the [Skill Catalog](Skill-Catalog) for the full mapping; the tagged v4.0.0 sources are the sole contract.
 
 # Gauntlet
 
@@ -82,10 +84,10 @@ The roadmap remains honest: selector fit scoring is frozen after showing no dete
 
 ## Canonical sources and evidence
 
-- [Gauntlet source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md)
-- [Execution model at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/gauntlet/reference/execution-model.md)
-- [Lens registry contract at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/gauntlet/reference/lens-registry.md)
-- [Runtime role binding at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/gauntlet/reference/runtime-role-binding.md)
-- [Synthetic replayable example at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills/gauntlet/examples/example-run)
-- [Run verifier at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/gauntlet/scripts/verify_run.py)
-- [Arbitrator certification evidence and caveat at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills/gauntlet/evals/arbitrator-certification)
+- [Gauntlet source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md)
+- [Execution model at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/reference/execution-model.md)
+- [Lens registry contract at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/reference/lens-registry.md)
+- [Runtime role binding at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/reference/runtime-role-binding.md)
+- [Synthetic replayable example at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills/gauntlet/examples/example-run)
+- [Run verifier at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/scripts/verify_run.py)
+- [Arbitrator certification evidence and caveat at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills/gauntlet/evals/arbitrator-certification)

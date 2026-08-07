@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v5.0.0
 >
-> **Canonical source:** [released source](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released source](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
 
 # Routine Work and Proportionality
 
@@ -25,9 +25,9 @@ Leave the routine path only if those reads reveal a material mismatch, hidden co
 
 ## Silence is part of proportionality
 
-A routine task does not produce a router record, Helix skip inventory, blindspot report, formal record, ledger entry, or UAT packet merely to document that no special discipline fired. The change and its bounded check are the appropriate evidence.
+A routine task does not produce an entry-point record, skip inventory, recon report, formal record, ledger entry, or UAT packet merely to document that no special discipline fired. The change and its bounded check are the appropriate evidence.
 
-This stays true when both workflow and epistemic layers are installed: the routine exit occurs before [Helix: Central Passage](Helix-Central-Passage). Absent triggers and absent pairings remain silent.
+This stays true when both workflow and epistemic layers are installed: the routine exit occurs before [`metacognate`](Skill-Metacognate) invents process. Absent triggers and absent pairings remain silent.
 
 ## What proportionality protects
 
@@ -35,5 +35,5 @@ More process is not evidence by itself. Extra steps are justified only when they
 
 ## Canonical references
 
-- [Routine fast path at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
-- [Router source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
+- [Routine fast path at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/metacognate/reference/routine-fast-path.md)
+- [`metacognate` at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/metacognate/SKILL.md)

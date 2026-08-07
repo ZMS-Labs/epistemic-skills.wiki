@@ -1,43 +1,43 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v5.0.0
 >
-> **Canonical source:** [released source](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
 
 # The Epistemic Arc
 
-The arc is a handoff model, not a mandatory checklist. Most tasks take the routine exit or fire zero or one discipline. When several observable triggers are present, `using-epistemic-skills` orders the work so that each discipline's output is useful to the next one.
+The arc is a handoff model, not a mandatory checklist. Most tasks take the routine exit or fire zero or one discipline. When several observable triggers are present, each member's description governs firing; `metacognate` owns the approach question and returns control.
 
 ```text
 routine -> change + bounded check
 
-resume -> continuity-verify -> router
-task -> recon -> decide -> contract -> workflow -> gate -> prove
-         blindspot     formal /       goal        work      gauntlet  evidence-locked-uat
-                       evidence       when needed            when needed
+resume -> decision-ledger resume mode -> metacognate / ordinary work
+task -> metacognate -> (named discipline) -> hand control back
 
-persist -> decision-ledger -> future re-anchoring
-delegate -> outsource -> external execution -> origin verification
+operational loop (when those triggers fire):
+  watch (notice) -> health (assess) -> triage (cause) -> did-it-land (verify)
+
+territory / settle / contract / gate / prove (trigger-dependent):
+  recon (three modes) -> resolve (three instruments) -> write-goal
+    -> gauntlet -> evidence-locked-uat
+
+persist -> decision-ledger
+delegate -> outsource
+interview -> open-questions
+maintain instructions -> context-audit
 ```
 
 ## The moments and their boundaries
 
-- **Resumption:** `continuity-verify` fires before the arc when remembered state controls the next action. It re-anchors a state digest; it does not do the resumed work.
-- **Recon:** `blindspot-pass` makes the territory legible when micro-recon finds a material mismatch, hidden coupling, uncertainty, or fan-out risk. It ends at understanding.
-- **Decision and evidence:** `applying-formal-rigor` derives a property claim; `evidence-research` assesses literature reception and holdings. Neither one renders a general ship/no-ship verdict.
-- **Contract:** `write-goal` is for explicit persistent-goal intent, not ordinary plan execution.
-- **Execution boundary:** `outsource` creates a committed, target-readable context packet before another model, agent, or process acts; the origin re-verifies returned claims.
-- **Gate and proof:** `gauntlet` evaluates a frozen high-stakes subject; `evidence-locked-uat` supplies evidence and a blinded verdict for material UI-facing completion.
-- **Persistence:** `decision-ledger` records qualifying consequential moments that lack an adequate durable artifact. It is retrospective and never a verdict.
+- **Entry:** `metacognate` decides how much process the moment deserves. Silence is success. It never enumerates members.
+- **Resumption:** `decision-ledger` resume mode re-anchors remembered state before resumed work.
+- **Operational loop:** `watch` proves an unattended observer; `health` reports state without converting `UNKNOWN` into `OK`; `triage` establishes cause by discriminating observation; `did-it-land` requires a runtime observation.
+- **Recon / resolve / contract / gate / proof:** unchanged in role from v4 — trigger-dependent, not conveyor-belt.
+- **Persistence / delegate / interview / context:** cross-cutting as before.
 
 ## Ordering has a purpose
 
-The router sequences multiple positive triggers roughly as recon, decision, contract, gate, and proof. A later consumer re-checks whether its input is still valid; if the subject changed materially, the relevant skill re-fires instead of patching stale output. A one-skill task relies on its own output, and a zero-skill task emits no router record.
-
-## Helix across the arc
-
-When workflow skills are present, [Helix: Central Passage](Helix-Central-Passage) positions a justified epistemic discipline relative to the workflow stage. It does not replace the router, and routine or absent pairs remain silent.
+A later consumer re-checks whether its input is still valid; if the subject changed materially, the relevant skill re-fires instead of patching stale output. A one-skill task relies on its own output; a zero-skill task emits no entry-point record.
 
 ## Canonical references
 
-- [Router source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
-- [Helix source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/helix/SKILL.md)
-- [Epistemic flexibility reference at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/epistemic-flexibility.md)
+- [`metacognate` at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/metacognate/SKILL.md)
+- [Skill tree at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)

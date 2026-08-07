@@ -1,8 +1,10 @@
 > **Maintainer handbook:** current development
 >
-> **Released baseline:** [v3.0.0 release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0.md)
+> **Released baseline:** [v5.0.0 release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-5.0.0.md)
 >
-> **Current development policy:** [`RELEASING.md` on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/RELEASING.md) is mutable and controls the next release when it differs from this summary.
+> **Current development policy:** [`RELEASING.md` on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/RELEASING.md) is mutable, version-neutral, and controls the next release when it differs from this summary.
+>
+> **Honesty:** v5.0.0 published with item 6 PARTIALLY MET and item 8 WAIVED. Immutable tags are not moved; corrections ship under a new semantic version or mutable Release-body amend only.
 
 # Release Process and Versioning
 
@@ -128,8 +130,8 @@ For v3.0.0 specifically, retain the two genuine P0 failures, the 88 zero-token A
 
 ## Sources
 
-- [Released v3.0.0 release policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/RELEASING.md)
-- [Released v3.0.0 notes](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0.md)
-- [Released v3.0.0 machine-readable risk record](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
-- [Released v3.0.0 security workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/.github/workflows/release-security.yml)
+- [Released v3.0.0 release policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/RELEASING.md)
+- [Released v3.0.0 notes](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-3.0.0.md)
+- [Released v3.0.0 machine-readable risk record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
+- [Released v3.0.0 security workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/release-security.yml)
 - **Current development:** [release policy on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/RELEASING.md)

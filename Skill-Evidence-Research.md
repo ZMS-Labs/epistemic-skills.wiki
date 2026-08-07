@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Historical page.** `evidence-research` is not a live skill in v5.0.0. Use **`resolve (literature)`**. Consolidated in v4.0.0.
 >
-> **Canonical source:** [released Evidence Research source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/evidence-research/SKILL.md)
+> Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
 # Evidence Research
 
@@ -78,8 +78,8 @@ When Zotero is available, matrix papers are deposited to a run-scoped collection
 
 ## Canonical sources and evidence
 
-- [Evidence Research source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/evidence-research/SKILL.md)
-- [Consensus first-contact profile at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/evidence-research/reference/consensus-first-contact.md)
-- [Observed Scite profile at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/evidence-research/reference/scite-profile.md)
-- [Scite first-contact provenance at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/evidence-research/reference/scite-first-contact.md)
-- [Zotero first-contact and deposit contract at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/evidence-research/reference/zotero-first-contact.md)
+- [Evidence Research source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/evidence-research/SKILL.md)
+- [Consensus first-contact profile at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/evidence-research/reference/consensus-first-contact.md)
+- [Observed Scite profile at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/evidence-research/reference/scite-profile.md)
+- [Scite first-contact provenance at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/evidence-research/reference/scite-first-contact.md)
+- [Zotero first-contact and deposit contract at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/evidence-research/reference/zotero-first-contact.md)

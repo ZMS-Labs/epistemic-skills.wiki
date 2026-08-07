@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.4.0
+> **Historical page.** `throwaway-prototyping` is not a live skill in v5.0.0. Use **`resolve (probe)`**. Consolidated in v4.0.0.
 >
-> **Canonical source:** [released Throwaway Prototyping source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.4.0/plugins/epistemic-skills/skills/throwaway-prototyping/SKILL.md)
+> Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
 # Throwaway Prototyping
 

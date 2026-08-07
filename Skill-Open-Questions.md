@@ -1,8 +1,10 @@
-> **Applies to:** epistemic-skills v3.4.0
+> **Applies to:** epistemic-skills v5.0.0
 >
 > **Canonical source:** [released Open Questions source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.4.0/plugins/epistemic-skills/skills/open-questions/SKILL.md)
 >
 > **v3.4.0 amendment:** 3.4.0 adds the frontier discipline for dependent docket items (ask only questions whose prerequisites are answered; recompute per round). The tagged SKILL.md is the sole contract; this page defers to it where they differ.
+>
+> **v4.0.0 note:** open-questions remains one of the eleven v4.0.0 skills; blindspot-pass, referenced below as the recon owner, was consolidated at v4.0.0 (2026-08-04) into [recon](Skill-Recon) as its brief mode (the seed-input handoff is unchanged in substance). See the [Skill Catalog](Skill-Catalog) for the full mapping; the tagged v4.0.0 sources are the sole contract.
 
 # Open Questions
 

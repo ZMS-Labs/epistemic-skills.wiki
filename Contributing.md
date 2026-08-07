@@ -1,8 +1,10 @@
 > **Maintainer handbook:** current development
 >
-> **Released policy baseline:** [v3.0.0 `CONTRIBUTING.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/CONTRIBUTING.md)
+> **Released policy baseline:** [v5.0.0 `CONTRIBUTING.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/CONTRIBUTING.md)
 >
 > **Current development:** [`CONTRIBUTING.md` on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/CONTRIBUTING.md) is mutable and controls new pull requests when it differs from this page.
+>
+> **v5.0.0 note:** invoke [`metacognate`](Skill-Metacognate) when the approach is uncertain; do not look for deleted `using-epistemic-skills` / `helix` seats. Inventory is fourteen skills — see the [Skill Catalog](Skill-Catalog).
 
 # Contributing
 
@@ -46,7 +48,7 @@ Before editing, preserve these structural properties:
 - `plugins/epistemic-skills/agents/` is the only canonical Gauntlet role tree.
 - root `skills` and `agents` are symlinks, not copied implementations.
 - harness manifests are thin adapters and must not acquire divergent method text.
-- the collection contains eleven skills: router, Helix, and nine disciplines.
+- the collection contains fourteen skills: router, Helix, and nine disciplines.
 - `using-epistemic-skills` remains the epistemic router; Helix remains the central passage between layers.
 - routine exits and absent triggers remain silent.
 - focused formal rigor stays inline and record-free; standard/high-assurance work uses `formal-rigor-record@2`.
@@ -128,8 +130,8 @@ The repository contract controls the Wiki. When documentation describes stable b
 
 ## Sources
 
-- [Released contribution policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/CONTRIBUTING.md)
-- [Released routine fast path](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
-- [Released DCO workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/.github/workflows/dco.yml)
+- [Released contribution policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/CONTRIBUTING.md)
+- [Released routine fast path](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
+- [Released DCO workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/dco.yml)
 - **Current development:** [contribution policy on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/CONTRIBUTING.md)
 - **Current development:** [test workflow on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/.github/workflows/epistemic-flexibility.yml)

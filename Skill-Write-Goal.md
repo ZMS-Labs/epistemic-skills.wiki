@@ -1,6 +1,8 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v5.0.0
 >
-> **Canonical source:** [released Write Goal source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/write-goal/SKILL.md)
+> **Canonical source:** [released Write Goal source](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/write-goal/SKILL.md)
+>
+> **v4.0.0 note:** write-goal remains one of the eleven v4.0.0 skills, but sibling names this v3.0.0 guide references were consolidated at v4.0.0 (2026-08-04): blindspot-pass → [recon](Skill-Recon)'s brief mode; applying-formal-rigor and evidence-research → [resolve](Skill-Resolve)'s derivation and literature instruments; continuity-verify → [decision-ledger](Skill-Decision-Ledger)'s resume mode (the mode name survives). See the [Skill Catalog](Skill-Catalog) for the full mapping; the tagged v4.0.0 sources are the sole contract.
 
 # Write Goal
 
@@ -74,6 +76,6 @@ The contract records direct proof, anti-proxy integrity, provenance, scope, prot
 
 ## Canonical sources and evidence
 
-- [Write Goal source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/write-goal/SKILL.md)
-- [Evidence basis and limits at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/write-goal/reference/evidence-basis.md)
-- [Router handoff contract at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
+- [Write Goal source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/write-goal/SKILL.md)
+- [Evidence basis and limits at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/write-goal/reference/evidence-basis.md)
+- [Router handoff contract at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)

@@ -1,6 +1,8 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v5.0.0
 >
-> **Canonical source:** [released Outsource source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/outsource/SKILL.md)
+> **Canonical source:** [released Outsource source](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/outsource/SKILL.md)
+>
+> **v5.0.0 note:** outsource remains a live skill. Sibling names consolidated at v4.0.0 still appear as vocabulary: blindspot-pass → [recon](Skill-Recon) brief mode; continuity-verify → [decision-ledger](Skill-Decision-Ledger) resume mode. See the [Skill Catalog](Skill-Catalog).
 
 # Outsource
 
@@ -71,6 +73,6 @@ The target returns `outsource-relay@1` with work ID, based-on commit, honest sta
 
 ## Canonical sources and evidence
 
-- [Outsource source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/outsource/SKILL.md)
-- [Handoff template at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/outsource/reference/HANDOFF_TEMPLATE.md)
-- [Outsource contract tests at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills/outsource/tests)
+- [Outsource source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/outsource/SKILL.md)
+- [Handoff template at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/outsource/reference/HANDOFF_TEMPLATE.md)
+- [Outsource contract tests at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills/outsource/tests)

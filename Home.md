@@ -1,6 +1,8 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v5.0.0
 >
-> **Canonical source:** [released source](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
+>
+> **v5.0.0** is the loop release: fourteen skills (one entry point + thirteen disciplines). The former router and Helix seats are deleted; pairing is a `metacognate` judgment. Post-publication gate honesty: item 6 PARTIALLY MET, item 8 WAIVED — see [Version History](Version-History).
 
 # epistemic-skills handbook
 
@@ -8,14 +10,16 @@ epistemic-skills helps an agent use the least process that can still expose an e
 
 ## Start from the current release
 
-This handbook is unversioned navigation over the versioned [v3.0.0 release](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v3.0.0). It explains the released contracts; the [canonical repository](https://github.com/ZMS-Labs/epistemic-skills) and its versioned sources control if this handbook and a contract differ. The release documents defined behavior and known limits, not universal behavioral superiority or cross-provider generality.
+This handbook is unversioned navigation over the versioned [v5.0.0 release](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v5.0.0). It explains the released contracts; the [canonical repository](https://github.com/ZMS-Labs/epistemic-skills) and its versioned sources control if this handbook and a contract differ. The release documents defined behavior and known limits, not universal behavioral superiority or cross-provider generality.
+
+v5.0.0 ships **fourteen** skills: `metacognate` (the only skill you invoke by name) and thirteen disciplines. `using-epistemic-skills` and `helix` were deleted; their evaluation corpora were preserved at package level. The operational loop seats are `watch`, `health`, `triage`, and `did-it-land`. See the [Skill Catalog](Skill-Catalog) and [Version History](Version-History).
 
 | Use the skills | Start with |
 |---|---|
 | New to the collection | [Start Here](Start-Here) |
 | Need the right amount of process | [Routine Work and Proportionality](Routine-Work-and-Proportionality) |
 | Need to decide what fires | [Choosing a Skill](Choosing-a-Skill) |
-| Running workflow and epistemic layers together | [Helix: Central Passage](Helix-Central-Passage) |
+| Need the entry-point contract | [metacognate](Skill-Metacognate) |
 | Need the whole sequence | [The Epistemic Arc](The-Epistemic-Arc) |
 | Installing or selecting a capability | [Installation and Harness Compatibility](Installation-and-Harness-Compatibility) or [Skill Catalog](Skill-Catalog) |
 
@@ -30,24 +34,18 @@ This handbook is unversioned navigation over the versioned [v3.0.0 release](http
 
 ## First decision: routine or a positive trigger?
 
-Start with the routine gate. Work stays routine only when it is reversible, local, directly checkable, and non-precedential. Make that change and run its bounded check; do not create a router record, a Helix skip inventory, or process-only evidence to say nothing happened. See [Routine Work and Proportionality](Routine-Work-and-Proportionality).
+Start with the routine gate. Work stays routine only when it is reversible, local, directly checkable, and non-precedential. Make that change and run its bounded check; do not invent an entry-point record or process-only evidence to say nothing happened. See [Routine Work and Proportionality](Routine-Work-and-Proportionality).
 
-When a real trigger remains, read `using-epistemic-skills`: it is the router that selects and orders the epistemic discipline(s), then defines the handoff between them.
+When the approach itself is uncertain, a claim is about to bear load, an observation contradicts a tool, or work resumes from a summary, invoke **`metacognate`**. It applies the routine gate first; **silence is a success state**. Every other member fires on its own description. See [metacognate](Skill-Metacognate) and [Choosing a Skill](Choosing-a-Skill).
 
-## The central passage
+## Pairing with a workflow layer
 
-When a workflow-skill layer is active too, Helix is the passage that pairs its stages with positively triggered epistemic disciplines:
-
-```text
-workflow skills  <->  Helix central passage  <->  epistemic router and disciplines
-```
-
-Helix does not replace the routine exit or route within the epistemic collection. Read [Helix: Central Passage](Helix-Central-Passage) for the pairing map and [Choosing a Skill](Choosing-a-Skill) for the decision boundary.
+When a workflow-skill layer (such as superpowers) is also active, pairing is a judgment `metacognate` makes at the moment it is needed — not a separate seat and not a stage-to-skill table. Either strand may interrupt the other; control returns to the point of interruption. The historical [Helix](Helix-Central-Passage) page documents the deleted pair-table seat.
 
 ## A compact arc
 
-`continuity-verify` re-anchors a genuine resumption; the routine path exits before the arc. For work with positive triggers, the router can sequence recon, decision, evidence, an explicit goal contract, a gate, and proof. `decision-ledger` persists qualifying consequential moments; `outsource` governs execution boundaries. [The Epistemic Arc](The-Epistemic-Arc) shows the handoffs, and [Core Concepts](Core-Concepts) defines the shared safeguards.
+`decision-ledger` resume mode re-anchors a genuine resumption; the routine path exits before the arc. For non-routine work, `metacognate` names the unanswerable condition and the discipline it implies. The operational loop is watch → health → triage → did-it-land. Recon, resolve, goal, gate, and proof remain trigger-dependent handoffs. [The Epistemic Arc](The-Epistemic-Arc) shows the handoffs; [Core Concepts](Core-Concepts) defines the shared safeguards.
 
 ## Source of truth
 
-Use this handbook to navigate. Use immutable v3.0.0 sources to establish released behavior, and label `main` only as current development. Historical evaluations retain their stated scope; see [Evidence, Status, and Known Limitations](Evidence-Status-and-Known-Limitations) before treating evidence as a broad guarantee.
+Use this handbook to navigate. Use immutable v5.0.0 sources to establish released behavior, and label `main` only as current development. Historical evaluations retain their stated scope; see [Evidence, Status, and Known Limitations](Evidence-Status-and-Known-Limitations) before treating evidence as a broad guarantee.

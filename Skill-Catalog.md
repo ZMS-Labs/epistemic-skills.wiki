@@ -1,29 +1,47 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Applies to:** epistemic-skills v5.0.0
 >
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
 
 # Skill Catalog
 
-The released package has exactly seventeen skills: the epistemic router, fifteen disciplines, and Helix. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
+The released package has exactly **fourteen** skills: one entry point (`metacognate`) and thirteen disciplines. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
 
 | Skill | Entry trigger | Purpose | Output | Guide |
 |---|---|---|---|---|
-| `using-epistemic-skills` | Non-routine work that may need more than one discipline, ordering, external crossing, or resumption | Applies the routine gate and routes positive epistemic triggers | Routing/handoff path; routine exit is record-free | [Guide](Skill-Using-Epistemic-Skills) |
-| `helix` | Workflow layer plus epistemic collection, non-routine task, and a positive pairing trigger; external crossing; ambiguous sequencing | Central passage pairing workflow stages to epistemic members | Member artifact plus fired/overridden `helix-check` where applicable | [Guide](Helix-Central-Passage) |
-| `blindspot-pass` | Micro-recon exposes material mismatch, hidden coupling, fuzzy scope, or fan-out risk | Read-only territory recon and request rewrite | Rewritten request, map, landmines, questions | [Guide](Skill-Blindspot-Pass) |
-| `applying-formal-rigor` | Explicit formal request or material multi-option system/design claim | Derive properties and synthesize the decision | Inline focused answer or `formal-rigor-record@2` | [Guide](Skill-Applying-Formal-Rigor) |
-| `evidence-research` | Scholarly evidence claim or before Consensus/Scite/Zotero calls | Build and qualify literature evidence | Evidence with reception/holdings provenance and stated limits | [Guide](Skill-Evidence-Research) |
-| `write-goal` | Explicit request to author/start/refine a durable goal or completion contract | Bind intent to proof, scope, blockers, and stop rule | Approved goal contract | [Guide](Skill-Write-Goal) |
-| `continuity-verify` | Resume from a summary/handoff/prior-state claim that the next action needs | Re-anchor remembered state | Verified state digest or explicit uncertainty | [Guide](Skill-Continuity-Verify) |
-| `decision-ledger` | Uncovered consequential decision, assumption, or recurrent correction needs durable reuse | Persist only what an adequate durable artifact does not already carry | Reused durable artifact or `ledger-entry@1` | [Guide](Skill-Decision-Ledger) |
-| `outsource` | Durable handoff to external model, agent, or process | Create and publish a complete repo-backed handoff | Exact-ref packet/pointer, or `BLOCKED` | [Guide](Skill-Outsource) |
-| `gauntlet` | High-stakes/irreversible decision, risky pre-merge, or high-stakes hard-to-verify claim | Multi-lens adversarial gate on a frozen subject | Conflict Ledger and computed GO/CONDITIONAL/NO-GO | [Guide](Skill-Gauntlet) |
-| `evidence-locked-uat` | Material UI acceptance claim or explicit UAT request | Blinded acceptance from evidence | Deterministic verdict and packet; `INCONCLUSIVE` stays inconclusive | [Guide](Skill-Evidence-Locked-UAT) |
-| `open-questions` | Operator asks an exhaustive one-by-one interview; un-best-guessable irreversible fork with operator present | Walk an append-allowed question ledger to empty | Emptied-or-parked ledger + 4-field stamp | [Guide](Skill-Open-Questions) |
-| `context-audit` | Explicit audit request; detected cross-layer instruction conflict; model-generation upgrade | Audit the assembled instruction context for conflicts, duplicates, and dead weight | Cut list as diff, conflict ledger, re-baseline watch; operator-gated apply | [Guide](Skill-Context-Audit) |
-| `agent-interface-design` | Authoring or modifying a tool schema, MCP surface, structured-output or dispatch contract another agent consumes | Encode constraints in interface structure, not prose or examples | Shipped interface + cold-consumer test evidence | [Guide](Skill-Agent-Interface-Design) |
-| `wayfinding` | Large foggy effort with unresolved decisions; tickets encoding unmade decisions | Decompose by decisions, work the frontier, mint tickets only from fog-free regions | Decision map + tickets with the three-fact handoff | [Guide](Skill-Wayfinding) |
-| `throwaway-prototyping` | A live decision cheaper to resolve by a disposable build than by more argument | Build to answer one pre-registered question; capture the answer; dispose; never promote | Recorded answer; disposed prototype | [Guide](Skill-Throwaway-Prototyping) |
-| `intent-traced-merge` | Merge/rebase conflicts with non-trivial hunks; undocumented merge resolutions | Trace both sides to origins; preserve both intents or record the drop; verify against both | Merged result with per-hunk rulings, both-origin checks green | [Guide](Skill-Intent-Traced-Merge) |
+| `metacognate` | Approach uncertain; claim about to bear load; observation contradicts a tool; resume from summary | Decide how much process this deserves — usually none — and hand control back | Unanswerable condition + named discipline; silence when routine clears | [Guide](Skill-Metacognate) |
+| `health` | State of a running system wanted, or a health claim about to bear load | Probe declared subjects against declared bounds; say what could not be reached | Per-subject `OK`/`WARN`/`CRITICAL`/`UNKNOWN`; roll-up with any `UNKNOWN` is at best `UNKNOWN` | [Guide](Skill-Health) |
+| `triage` | Specific subject broken/degraded; cause not established | Eliminate candidates by observation, cheapest discriminator first | `CAUSE`/`NARROWED`/`UNKNOWN`/`NOT-BROKEN` with discriminating observation | [Guide](Skill-Triage) |
+| `did-it-land` | Change believed applied and something depends on it | Observe the runtime; re-check past the revert window | `LANDED`/`REVERTED`/`UNVERIFIED` | [Guide](Skill-Did-It-Land) |
+| `watch` | Bound must be noticed while unattended; watcher must be proven | Specify and prove an external watcher | `DECLARED`/`INERT`/`PROVEN`/`SUSPECT`; never "installed" before first proof fire | [Guide](Skill-Watch) |
+| `recon` | Territory must be mapped before effort commits (brief / initiative / candidate) | Read, decompose, or harvest — understanding only | Rewritten request; decision map + fog-free tickets; harvest record | [Guide](Skill-Recon) |
+| `resolve` | Live question needs an instrument (derivation / literature / probe) | Settle with the cheapest sufficient instrument | Derivation or formal record; claim-evidence matrix; recorded probe answer | [Guide](Skill-Resolve) |
+| `write-goal` | Explicit durable goal / completion contract | Bind intent to proof, scope, blockers, stop rule | Approved goal contract | [Guide](Skill-Write-Goal) |
+| `decision-ledger` | Consequential uncovered moment needs durability; resume depends on remembered state | Persist the gap; re-anchor on resume | Artifact reference or `ledger-entry@1`; state digest; never a verdict | [Guide](Skill-Decision-Ledger) |
+| `outsource` | Durable handoff to external model/agent/process | Repo-backed complete handoff | Exact-ref packet/pointer, or `BLOCKED` | [Guide](Skill-Outsource) |
+| `gauntlet` | High-stakes / irreversible / risky pre-merge gate | Multi-lens adversarial review of frozen subject | Conflict Ledger + GO/CONDITIONAL/NO-GO | [Guide](Skill-Gauntlet) |
+| `evidence-locked-uat` | Material UI acceptance or explicit UAT | Blinded acceptance from evidence | Packet + verdict; `INCONCLUSIVE` stays inconclusive | [Guide](Skill-Evidence-Locked-UAT) |
+| `open-questions` | Exhaustive interview; un-best-guessable irreversible fork with operator present | Walk question ledger to empty/parked | Emptied-or-parked ledger + 4-field stamp | [Guide](Skill-Open-Questions) |
+| `context-audit` | Explicit audit; cross-layer instruction conflict; model-generation upgrade | Audit assembled instruction context | Cut list, conflict ledger, re-baseline watch | [Guide](Skill-Context-Audit) |
 
-Routine work is not an eighteenth skill. It exits after a bounded check when it is reversible, local, directly checkable, and non-precedential. [Choosing a Skill](Choosing-a-Skill) and [Workflow Recipes](Workflow-Recipes) provide task-first routes.
+**Craft doctrine (not disciplines):** intent-traced-merge and agent-interface-design live under [`plugins/epistemic-skills/reference/craft/`](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/reference/craft) (v4.0.0 demotion).
+
+## Deleted in v5.0.0
+
+| Former skill | Replacement | Historical guide |
+|---|---|---|
+| `using-epistemic-skills` | `metacognate` | [Using Epistemic Skills](Skill-Using-Epistemic-Skills) |
+| `helix` | `metacognate` Tier 2 pairing judgment (not a pair table) | [Helix: Central Passage](Helix-Central-Passage) |
+
+## Consolidated names (v3.x → v4.0.0, still current vocabulary)
+
+| v3.x skill | Current home | Historical guide |
+|---|---|---|
+| `blindspot-pass` | `recon` — brief mode | [Blindspot Pass](Skill-Blindspot-Pass) |
+| `wayfinding` | `recon` — initiative mode | [Wayfinding](Skill-Wayfinding) |
+| `harvest-before-adopt` | `recon` — candidate mode | [Recon](Skill-Recon) |
+| `applying-formal-rigor` | `resolve` — derivation | [Applying Formal Rigor](Skill-Applying-Formal-Rigor) |
+| `evidence-research` | `resolve` — literature | [Evidence Research](Skill-Evidence-Research) |
+| `throwaway-prototyping` | `resolve` — probe | [Throwaway Prototyping](Skill-Throwaway-Prototyping) |
+| `continuity-verify` | `decision-ledger` — resume mode | [Continuity Verify](Skill-Continuity-Verify) |
+
+Routine work is not a fifteenth skill. [Choosing a Skill](Choosing-a-Skill) and [Workflow Recipes](Workflow-Recipes) provide task-first routes.

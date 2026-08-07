@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.4.0
+> **Historical page.** `intent-traced-merge` is not a live skill in v5.0.0. Use **`reference/craft/intent-traced-merge.md`**. Demoted to craft doctrine in v4.0.0.
 >
-> **Canonical source:** [released Intent-Traced Merge source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.4.0/plugins/epistemic-skills/skills/intent-traced-merge/SKILL.md)
+> Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
 # Intent-Traced Merge
 

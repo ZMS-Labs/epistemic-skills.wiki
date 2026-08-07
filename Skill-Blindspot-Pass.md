@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Historical page.** `blindspot-pass` is not a live skill in v5.0.0. Use **`recon (brief mode)`**. Consolidated in v4.0.0.
 >
-> **Canonical source:** [released Blindspot Pass source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/blindspot-pass/SKILL.md)
+> Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
 # Blindspot Pass
 
@@ -77,6 +77,6 @@ The optional blast-radius quiz is a close-out bookend for a non-trivial change, 
 
 ## Canonical sources and evidence
 
-- [Blindspot Pass source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/blindspot-pass/SKILL.md)
-- [Blast-radius quiz at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/blindspot-pass/reference/blast-radius-quiz.md)
-- [Routine fast path used by micro-recon at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
+- [Blindspot Pass source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/blindspot-pass/SKILL.md)
+- [Blast-radius quiz at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/blindspot-pass/reference/blast-radius-quiz.md)
+- [Routine fast path used by micro-recon at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)

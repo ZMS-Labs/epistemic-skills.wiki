@@ -1,8 +1,15 @@
 > **Maintainer handbook:** current development
 >
-> **Released truth source:** [v3.0.0 risk-acceptance record](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
+> **Released truth source:** [v3.0.0 risk-acceptance record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
 >
 > This page summarizes accepted risk. The machine-readable release record controls if wording differs.
+>
+> **v4.0.0 update:** the risk-acceptance record remains the controlling document, append-only (accepted scopes are never rewritten). Per the [v4.0.0 release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-4.0.0.md): `G3-R1`'s exit criterion was met 2026-08-04 — the amended AC-07 planted-flaw battery ran blind, 10/10 catch, CERTIFIED at standard rigor (same-model-family caveat stands) — and is recorded in `revisit_history`; all other accepted scopes are unchanged. The four-arm behavioral campaign ran under its committed design (72/72 blinded seeded trials) and found **no arm separation** — behavioral superiority remains UNESTABLISHED, now with evidence. The 2026-08-04 trigger epochs predate the consolidation; the merged trigger surfaces of recon/resolve/decision-ledger are new subjects and re-arm per [`docs/policy/EVIDENCE-POLICY.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/policy/EVIDENCE-POLICY.md). The body below documents the v3.0.0-era record and retains its original status language.
+
+
+> **v5.0.0 honesty:** publication item 6 was only PARTIALLY MET; item 8 was WAIVED. Read the [errata](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-5.0.0-ERRATA-2026-08-06.md) and [post-release independent review](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/POST-RELEASE-INDEPENDENT-REVIEW-5.0.0-2026-08-06.md) (NO-GO for retrospective certification) before treating v5.0.0 as gate-complete.
+>
+> Successor corrective work on `main`: [SUCCESSOR-PROGRESS-104-105-2026-08-07.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/SUCCESSOR-PROGRESS-104-105-2026-08-07.md).
 
 # Evidence, Status, and Known Limitations
 
@@ -114,9 +121,9 @@ Avoid:
 
 ## Sources
 
-- [v3.0.0 release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0.md)
-- [Machine-readable v3.0.0 risk acceptance](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
-- [Formal-rigor V3 post-hoc diagnostic](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/evidence/2026-07-26-formal-rigor-v3-posthoc-diagnostic.md)
-- [Released proportionality campaign results](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality/blinded/results/RESULTS.md)
-- [Released Gauntlet skill status](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md)
+- [v3.0.0 release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-3.0.0.md)
+- [Machine-readable v3.0.0 risk acceptance](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
+- [Formal-rigor V3 post-hoc diagnostic](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/evidence/2026-07-26-formal-rigor-v3-posthoc-diagnostic.md)
+- [Released proportionality campaign results](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality/blinded/results/RESULTS.md)
+- [Released Gauntlet skill status](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md)
 - **Current development:** [release evidence on `main`](https://github.com/ZMS-Labs/epistemic-skills/tree/main/docs/release)

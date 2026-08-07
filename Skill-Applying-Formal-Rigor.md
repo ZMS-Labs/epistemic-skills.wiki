@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Historical page.** `applying-formal-rigor` is not a live skill in v5.0.0. Use **`resolve (derivation)`**. Consolidated in v4.0.0.
 >
-> **Canonical source:** [released Applying Formal Rigor source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/SKILL.md)
+> Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
 # Applying Formal Rigor
 
@@ -74,8 +74,8 @@ Standard and high-assurance work emits `formal-rigor-record@2`: subject and vali
 
 ## Canonical sources and evidence
 
-- [Applying Formal Rigor source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/SKILL.md)
-- [Specialist module registry at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/reference/modules/index.md)
-- [`formal-rigor-record@2` schema at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/formal-rigor-record.schema.json)
-- [Valid record example at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/examples/valid-formal-rigor-record.json)
-- [Formal-rigor fixture suite at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures)
+- [Applying Formal Rigor source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/SKILL.md)
+- [Specialist module registry at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/reference/modules/index.md)
+- [`formal-rigor-record@2` schema at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures/formal-rigor-record.schema.json)
+- [Valid record example at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/examples/valid-formal-rigor-record.json)
+- [Formal-rigor fixture suite at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills/applying-formal-rigor/evals/formal-rigor-v2-fixtures)

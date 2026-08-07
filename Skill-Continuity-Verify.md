@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.0.0
+> **Historical page.** `continuity-verify` is not a live skill in v5.0.0. Use **`decision-ledger (resume mode)`**. Consolidated in v4.0.0.
 >
-> **Canonical source:** [released Continuity Verify source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/continuity-verify/SKILL.md)
+> Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
 # Continuity Verify
 
@@ -73,7 +73,7 @@ A trivial resumption with no load-bearing claim may close with a one-line check 
 
 ## Canonical sources and evidence
 
-- [Continuity Verify source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/continuity-verify/SKILL.md)
-- [Resume-fixture smoke check at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills/continuity-verify/evals/resume-fixtures)
-- [Trust contracts at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/contracts/README.md)
-- [Decision-ledger consumption contract at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md)
+- [Continuity Verify source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/continuity-verify/SKILL.md)
+- [Resume-fixture smoke check at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills/continuity-verify/evals/resume-fixtures)
+- [Trust contracts at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/contracts/README.md)
+- [Decision-ledger consumption contract at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md)

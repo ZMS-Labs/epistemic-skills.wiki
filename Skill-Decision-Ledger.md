@@ -1,8 +1,10 @@
-> **Applies to:** epistemic-skills v3.4.0
+> **Applies to:** epistemic-skills v5.0.0
 >
-> **Canonical source:** [released Decision Ledger source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md)
+> **Canonical source:** [released Decision Ledger source](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md)
 >
 > **v3.4.0 amendment:** 3.4.0 adds outcome reviews with the anti-hindsight boundary (prediction and result recorded as separate untouched facts; generalized lessons require operator approval) and prototype-finding capture. The tagged SKILL.md is the sole contract; this page defers to it where they differ.
+>
+> **v4.0.0 amendment:** decision-ledger absorbs [continuity-verify](Skill-Continuity-Verify) as its **resume mode** (a third, pre-arc trigger; the mode name continuity-verify survives; method at [`reference/mode-resume.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/reference/mode-resume.md)), and **outcome arrival is a first-class second trigger** (promoted 2026-08-04 by the creation-gate revisit): the skill fires when a ledgered decision's outcome becomes observable, not only when a decision is made. The tagged v4.0.0 SKILL.md is the sole contract; this page defers to it where they differ.
 
 # Decision Ledger
 
@@ -70,15 +72,16 @@ Corrections never edit history; a new entry links to superseded entries. The gra
 
 ## Related skills and handoffs
 
-- [Continuity Verify](Skill-Continuity-Verify) consumes ledger entries as leads and re-anchors them on resumption.
-- [Applying Formal Rigor](Skill-Applying-Formal-Rigor), [Write Goal](Skill-Write-Goal), and committed plans may already be adequate durable homes.
+- Resume mode (the former [Continuity Verify](Skill-Continuity-Verify)) consumes ledger entries as leads and re-anchors them on resumption.
+- [Resolve](Skill-Resolve)'s derivation records (the former [Applying Formal Rigor](Skill-Applying-Formal-Rigor)), [Write Goal](Skill-Write-Goal), and committed plans may already be adequate durable homes.
 - [Gauntlet](Skill-Gauntlet) may consume a decision coordinate in its dossier, but its run telemetry is a separate ledger.
 - [Using Epistemic Skills](Skill-Using-Epistemic-Skills) treats this as a retrospective, cross-cutting trigger rather than an arc stage.
 
 ## Canonical sources and evidence
 
-- [Decision Ledger source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md)
-- [`ledger-entry@1` schema at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/decision-ledger/reference/ledger-entry.schema.json)
-- [Recurrent correction example at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/decision-ledger/reference/example-correction-with-chain.json)
-- [Reference validation and human-review boundary at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/decision-ledger/reference/README.md)
-- [Proportionality fixture suite at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills/decision-ledger/evals/proportionality)
+- [Decision Ledger source at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md)
+- [Resume mode method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/reference/mode-resume.md)
+- [`ledger-entry@1` schema at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/reference/ledger-entry.schema.json)
+- [Recurrent correction example at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/reference/example-correction-with-chain.json)
+- [Reference validation and human-review boundary at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/reference/README.md)
+- [Proportionality fixture suite at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills/decision-ledger/evals/proportionality)

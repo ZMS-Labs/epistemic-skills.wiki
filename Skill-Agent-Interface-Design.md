@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v3.3.0
+> **Historical page.** `agent-interface-design` is not a live skill in v5.0.0. Use **`reference/craft/agent-interface-design.md`**. Demoted to craft doctrine in v4.0.0.
 >
-> **Canonical source:** [released Agent Interface Design source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.3.0/plugins/epistemic-skills/skills/agent-interface-design/SKILL.md)
+> Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
 # Agent Interface Design
 
