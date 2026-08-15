@@ -1,3 +1,5 @@
+> **Current release: v5.1.0** (fifteen skills — `manifest`, the mission-custody seat, was added; custody `verify` is now read-only). The v5.1.0 handbook pass is in progress; where a page still describes v5.0.0, the tagged [v5.1.0 source](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v5.1.0) controls. The [installation page](Installation-and-Harness-Compatibility) is already v5.1.0-aligned.
+
 > **Applies to:** epistemic-skills v5.0.0
 >
 > **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
