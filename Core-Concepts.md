@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical source:** [released source](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released source](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
 
 # Core Concepts
 
@@ -10,9 +10,25 @@ The collection is organized around disciplined boundaries: use enough process to
 
 Routine work exits before the arc when it is reversible, local, directly checkable, and non-precedential. Beyond that gate, a skill fires from an observable positive trigger, not from task size, unfamiliarity alone, or the mere presence of a tool. [Routine Work and Proportionality](Routine-Work-and-Proportionality) is the starting rule.
 
-## Router, disciplines, and Helix
+## Entry point, disciplines, and pairing
 
-`using-epistemic-skills` is the router: it applies the routine gate, selects and sequences positive epistemic disciplines, and defines their handoffs. The disciplines each own a bounded moment. [Helix: Central Passage](Helix-Central-Passage) connects that layer to workflow skills by pairing a justified discipline with a workflow stage; it never routes inside either collection.
+`metacognate` is the only skill you invoke by name. It applies the routine gate
+first and hands off to a discipline only when a positive trigger fires —
+**silence is a success state**. The fourteen disciplines each own one bounded
+moment and fire on their own description, not on `metacognate`'s say-so.
+
+There is no router seat and no pair table. `using-epistemic-skills` (the former
+router) and `helix` (the former pairing seat) were both deleted in v5.0.0, and
+they are not coming back: a router that enumerates its members becomes a
+hand-maintained projection of a directory, and every such projection in this
+project has drifted. Pairing with a workflow layer is a judgment `metacognate`
+makes at the moment it is needed. Either strand may interrupt the other, and
+control returns to the point of interruption — which is the thing a stage-to-skill
+table structurally cannot do, and the reason it was replaced rather than renamed.
+
+The historical [Helix](Helix-Central-Passage) and
+[using-epistemic-skills](Skill-Using-Epistemic-Skills) pages document the deleted
+seats.
 
 ## Evidence is not authority
 
@@ -34,6 +50,6 @@ Each skill stops where the next consumer begins. A routine task does not manufac
 
 ## Canonical references
 
-- [Epistemic flexibility reference at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/epistemic-flexibility.md)
-- [Router source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
-- [Routine fast path at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
+- [Epistemic flexibility reference at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/epistemic-flexibility.md)
+- [Router source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
+- [Routine fast path at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)

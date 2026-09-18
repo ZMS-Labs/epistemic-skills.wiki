@@ -26,13 +26,13 @@ The v3.0.0 release aligns the version-bearing surfaces at `3.0.0`. Some markers,
 
 | Harness | Released files | Path rule | Runtime-specific addition |
 |---|---|---|---|
-| Claude Code | [marketplace](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.claude-plugin/marketplace.json), [package manifest](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/.claude-plugin/plugin.json) | Marketplace source is `./plugins/epistemic-skills`. | None in the manifest beyond package discovery. |
-| Codex | [marketplace](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.agents/plugins/marketplace.json), [package manifest](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/.codex-plugin/plugin.json) | Manifest `skills` is package-relative. | Run the released Gauntlet role renderer into the user-agent registry. |
-| Cursor | [root plugin](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.cursor-plugin/plugin.json), [team marketplace](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.cursor-plugin/marketplace.json), [package plugin](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/.cursor-plugin/plugin.json) | Root paths include `plugins/epistemic-skills`; package-local paths are `./skills` and `./agents`. | Marketplace listing remains external; local and team-marketplace packaging are distinct from behavioral evidence. |
-| Gemini CLI | [`gemini-extension.json`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/gemini-extension.json), [`GEMINI.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/GEMINI.md) | Uses root context and root `skills` symlink. | Extension validation and session restart. |
-| Antigravity | [`plugin.json`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugin.json) | Native marker consumes the shared root trees. | Install and validate through `agy`; do not combine native, linked, and imported copies. |
-| Kimi Code | [root Kimi manifest](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.kimi-plugin/plugin.json) | Points to `./plugins/epistemic-skills/skills/`. | `skillInstructions` maps user questions and isolated role calls to native tools. |
-| Generic host | [canonical skills tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills) | Direct Agent Skills loading. | Host must supply any runtime primitive required by the selected skill. |
+| Claude Code | [marketplace](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.claude-plugin/marketplace.json), [package manifest](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/.claude-plugin/plugin.json) | Marketplace source is `./plugins/epistemic-skills`. | None in the manifest beyond package discovery. |
+| Codex | [marketplace](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.agents/plugins/marketplace.json), [package manifest](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/.codex-plugin/plugin.json) | Manifest `skills` is package-relative. | Run the released Gauntlet role renderer into the user-agent registry. |
+| Cursor | [root plugin](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.cursor-plugin/plugin.json), [team marketplace](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.cursor-plugin/marketplace.json), [package plugin](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/.cursor-plugin/plugin.json) | Root paths include `plugins/epistemic-skills`; package-local paths are `./skills` and `./agents`. | Marketplace listing remains external; local and team-marketplace packaging are distinct from behavioral evidence. |
+| Gemini CLI | [`gemini-extension.json`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/gemini-extension.json), [`GEMINI.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/GEMINI.md) | Uses root context and root `skills` symlink. | Extension validation and session restart. |
+| Antigravity | [`plugin.json`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugin.json) | Native marker consumes the shared root trees. | Install and validate through `agy`; do not combine native, linked, and imported copies. |
+| Kimi Code | [root Kimi manifest](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.kimi-plugin/plugin.json) | Points to `./plugins/epistemic-skills/skills/`. | `skillInstructions` maps user questions and isolated role calls to native tools. |
+| Generic host | [canonical skills tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills) | Direct Agent Skills loading. | Host must supply any runtime primitive required by the selected skill. |
 
 ## The one-copy invariant
 
@@ -48,9 +48,9 @@ A report that “the skill appears” is insufficient if the harness can see two
 
 ## Runtime role binding
 
-The five Gauntlet roles are canonical Markdown files under [`agents/`](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/agents). Role binding must preserve exact role content and isolated contexts.
+The five Gauntlet roles are canonical Markdown files under [`agents/`](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/agents). Role binding must preserve exact role content and isolated contexts.
 
-Codex has a special packaging bridge: [`render_codex_agents.py`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/scripts/render_codex_agents.py) renders the packaged Markdown roles into the native user-agent registry. This is required because the package manifest does not itself register collaboration-agent types. The Gauntlet also retains a hashed materialized-role fallback for tasks started before registration.
+Codex has a special packaging bridge: [`render_codex_agents.py`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/gauntlet/scripts/render_codex_agents.py) renders the packaged Markdown roles into the native user-agent registry. This is required because the package manifest does not itself register collaboration-agent types. The Gauntlet also retains a hashed materialized-role fallback for tasks started before registration.
 
 Other harnesses may register custom roles directly or paste exact role definitions into isolated calls. A single context emitting multiple role-labeled sections is not equivalent to isolated evaluators.
 
@@ -60,7 +60,7 @@ For a manifest, path, or harness integration change:
 
 1. Confirm the change does not create a second skills or agents tree.
 2. Resolve every manifest path from the directory where that manifest lives.
-3. Verify all expected names and the exact count of fourteen skills.
+3. Verify all expected names and the exact count of fifteen skills.
 4. Verify the five Gauntlet roles where the surface advertises agents.
 5. Keep description text consistent about router, nine disciplines, and Helix.
 6. Run package integration and committed-JSON checks.
@@ -91,7 +91,7 @@ Passing a manifest validator answers only the first question. Source inspection 
 
 ## Canonical sources
 
-- [Released v3.0.0 repository layout](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/README.md#layout)
-- [Released v3.0.0 installation contract](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/README.md#install)
-- [Released runtime role-binding reference](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/gauntlet/reference/runtime-role-binding.md)
+- [Released v3.0.0 repository layout](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/README.md#layout)
+- [Released v3.0.0 installation contract](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/README.md#install)
+- [Released runtime role-binding reference](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/gauntlet/reference/runtime-role-binding.md)
 - **Current development:** [packaging architecture on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/docs/superpowers/specs/2026-07-18-agentic-skills-packaging-architecture.md)

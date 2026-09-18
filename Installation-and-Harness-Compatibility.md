@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v5.1.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.1.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
 >
 > Prefer immutable `v5.1.0` coordinates. `main` is current development and may move ahead of the tag.
 
@@ -87,4 +87,4 @@ Use only when no native plugin or extension exists. Frontmatter `description` is
 
 - [README installation section at v5.1.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.1.0/README.md#installation-and-compatibility)
 - [Cross-Harness Packaging](Cross-Harness-Packaging)
-- [Harness verification matrix (successor)](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.1.0/docs/release/HARNESS-VERIFICATION-MATRIX-SUCCESSOR-2026-08-07.md)
+- [Harness verification matrix (successor)](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/HARNESS-VERIFICATION-MATRIX-SUCCESSOR-2026-08-07.md)

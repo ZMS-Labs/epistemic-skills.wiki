@@ -38,7 +38,7 @@ Use a discipline when the first reads expose a positive trigger:
 | High-stakes or irreversible frozen decision | [Gauntlet](Skill-Gauntlet) |
 | Material user-visible completion claim | [Evidence-Locked UAT](Skill-Evidence-Locked-UAT) |
 
-If a workflow-skill layer is active, [Helix](Helix-Central-Passage) is the central passage that pairs the workflow stage with the positively triggered discipline. It does not require every skill or replace the routine exit.
+If a workflow-skill layer also runs, pairing with it is a [`metacognate`](Skill-Metacognate) Tier 2 judgment made at the moment it is needed. Historical [Helix](Helix-Central-Passage) is not a live seat; there is no pair table.
 
 ## Repository invariants
 
@@ -48,8 +48,9 @@ Before editing, preserve these structural properties:
 - `plugins/epistemic-skills/agents/` is the only canonical Gauntlet role tree.
 - root `skills` and `agents` are symlinks, not copied implementations.
 - harness manifests are thin adapters and must not acquire divergent method text.
-- the collection contains fourteen skills: router, Helix, and nine disciplines.
-- `using-epistemic-skills` remains the epistemic router; Helix remains the central passage between layers.
+- the collection contains fifteen skills: one entry point (`metacognate`) and fourteen disciplines.
+- `metacognate` is the sole entry point. There is no router seat and no pair table: `using-epistemic-skills` and `helix` were deleted in v5.0.0 and must not be reintroduced.
+- no skill enumerates its siblings. `ROUTING.md` is generated from per-skill `metadata.hands-to` and byte-verified in CI; a hand-authored routing table fails the build.
 - routine exits and absent triggers remain silent.
 - focused formal rigor stays inline and record-free; standard/high-assurance work uses `formal-rigor-record@2`.
 - schema and closed-vocabulary additions change the verifier and tests in the same pull request.
@@ -130,8 +131,8 @@ The repository contract controls the Wiki. When documentation describes stable b
 
 ## Sources
 
-- [Released contribution policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/CONTRIBUTING.md)
-- [Released routine fast path](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
-- [Released DCO workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/dco.yml)
+- [Released contribution policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/CONTRIBUTING.md)
+- [Released routine fast path](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/metacognate/reference/routine-fast-path.md)
+- [Released DCO workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.github/workflows/dco.yml)
 - **Current development:** [contribution policy on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/CONTRIBUTING.md)
 - **Current development:** [test workflow on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/.github/workflows/epistemic-flexibility.yml)

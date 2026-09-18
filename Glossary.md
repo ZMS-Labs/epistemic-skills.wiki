@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical sources:** [`metacognate`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/metacognate/SKILL.md) and [RELEASE-5.0.0.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-5.0.0.md)
+> **Canonical sources:** [`metacognate`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/metacognate/SKILL.md) and [RELEASE-5.0.0.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/RELEASE-5.0.0.md)
 
 # Glossary
 
@@ -38,4 +38,10 @@
 
 **Unresolved uncertainty** — A condition where evidence cannot support proceeding. It remains visible as a hold/escalation/probe choice rather than being explained away.
 
-**v5.0.0 support boundary** — Current immutable support point (fourteen skills). Published with item 6 PARTIALLY MET and item 8 WAIVED; see errata and post-release review. Does not claim universal behavioral superiority or gate-complete certification.
+**v6.0.0 support boundary** — The current immutable support point (fifteen skills). Published as an **exception release**: four independent publication reviews returned NO-GO and the owner overrode the judgment gate under a recorded exception. The integrity gates were met on their own terms and were not waived. Does not claim universal behavioral superiority or gate-complete certification.
+
+**Exception release** — A release published without a `GO` from the independent publication gate, under a recorded owner exception that must state, *before* the tag is created: that the gate did not reach GO, that no GO exists, the owner and date and scope, what evidence remains and what it cannot establish, and the successor condition. The exception reaches the judgment gate only; it never reaches the integrity gates. Contrast **conforming release**.
+
+**Conforming release** — A release carrying a recorded `GO` from an independent publication gate on the exact tagged candidate, with no unresolved P1 or P2. v6.0.0 is *not* one.
+
+**v5.0.0 support boundary** *(historical)* — The immutable support point before v5.1.0 (fourteen skills). Published with item 6 PARTIALLY MET and item 8 WAIVED; see errata and post-release review.

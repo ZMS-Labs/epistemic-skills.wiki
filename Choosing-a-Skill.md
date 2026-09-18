@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
 
 # Choosing a Skill
 
@@ -45,4 +45,4 @@ The routine path is not a lesser result. It is the correct result when the four 
 
 - [`metacognate` at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/metacognate/SKILL.md)
 - [Routine fast path at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/metacognate/reference/routine-fast-path.md)
-- [Generated ROUTING.md at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/ROUTING.md)
+- [Generated ROUTING.md at v6.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/ROUTING.md)

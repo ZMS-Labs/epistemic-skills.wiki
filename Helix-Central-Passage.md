@@ -1,4 +1,4 @@
-> **Historical page.** `helix` is not a live skill in v5.0.0. Use **`metacognate (Tier 2 pairing judgment)`**. Deleted in v5.0.0; pair tables cannot hand control back.
+> **Historical page.** `helix` is not a live skill. Use **`metacognate (Tier 2 pairing judgment)`**. Deleted in v5.0.0; pair tables cannot hand control back.
 >
 > Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
@@ -92,7 +92,7 @@ Routine work, `(none mandatory)` rows, absent triggers, and standalone single-la
 
 ## Canonical sources and evidence
 
-- [Helix source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/helix/SKILL.md)
-- [Router source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
-- [Routine fast path at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
-- [Trust-contract carriers at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/contracts/README.md)
+- [Helix source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/helix/SKILL.md)
+- [Router source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
+- [Routine fast path at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
+- [Trust-contract carriers at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/contracts/README.md)

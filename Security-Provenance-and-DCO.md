@@ -1,6 +1,6 @@
 > **Maintainer handbook:** current development
 >
-> **Released baseline:** [v3.0.0 release-security workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/release-security.yml)
+> **Released baseline:** [v3.0.0 release-security workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/.github/workflows/release-security.yml)
 >
 > Historical review records are dated evidence about their frozen subjects. They are not standing certification of later commits.
 
@@ -10,7 +10,7 @@ The repository's publication trust is layered: contribution rights, source prove
 
 ## License and contribution rights
 
-epistemic-skills is distributed under [GPL-3.0-or-later](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/LICENSE). Contributions use Developer Certificate of Origin 1.1 sign-off.
+epistemic-skills is distributed under [GPL-3.0-or-later](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/LICENSE). Contributions use Developer Certificate of Origin 1.1 sign-off.
 
 Every commit in a pull request must contain a `Signed-off-by` trailer matching the commit author identity:
 
@@ -22,7 +22,7 @@ DCO is a contributor declaration of the right to submit the work. It is not a co
 
 ## DCO workflow design
 
-The released [`dco.yml`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/dco.yml) runs on `pull_request_target` with read-only content and pull-request permissions. It checks out the trusted base revision—not the untrusted pull-request head—and executes the base branch's checker.
+The released [`dco.yml`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.github/workflows/dco.yml) runs on `pull_request_target` with read-only content and pull-request permissions. It checks out the trusted base revision—not the untrusted pull-request head—and executes the base branch's checker.
 
 The policy test suite covers:
 
@@ -31,11 +31,11 @@ The policy test suite covers:
 - mixed signed and unsigned history; and
 - a sign-off identity that does not match the commit author.
 
-The dated [DCO live proof from 2026-07-17](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/DCO-LIVE-PROOF-2026-07-17.md) records a negative control that failed and a signed positive path. It demonstrates that historical workflow exercise; it does not certify future commits. Every new pull request must pass its own DCO check.
+The dated [DCO live proof from 2026-07-17](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/DCO-LIVE-PROOF-2026-07-17.md) records a negative control that failed and a signed positive path. It demonstrates that historical workflow exercise; it does not certify future commits. Every new pull request must pass its own DCO check.
 
 ## Full-history secret scanning
 
-The released [`release-security` workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/release-security.yml):
+The released [`release-security` workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.github/workflows/release-security.yml):
 
 1. checks out complete Git history with `fetch-depth: 0`;
 2. installs gitleaks v8.30.1;
@@ -68,7 +68,7 @@ Before release, independently review the public diff and history for:
 - retained run artifacts that were intended to remain local; and
 - links to missing, private, or mutable evidence.
 
-The [2026-07-17 public release review](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/PUBLIC-RELEASE-REVIEW-2026-07-17.md) and [2026-07-21 addendum](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/PUBLIC-RELEASE-REVIEW-ADDENDUM-2026-07-21.md) are useful examples. Their scope ended at named historical revisions. The addendum found and removed or scrubbed private-topology material without rewriting history. Neither document is a standing claim that later commits are clean.
+The [2026-07-17 public release review](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/PUBLIC-RELEASE-REVIEW-2026-07-17.md) and [2026-07-21 addendum](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/PUBLIC-RELEASE-REVIEW-ADDENDUM-2026-07-21.md) are useful examples. Their scope ended at named historical revisions. The addendum found and removed or scrubbed private-topology material without rewriting history. Neither document is a standing claim that later commits are clean.
 
 ## Provenance of evaluation evidence
 
@@ -112,9 +112,9 @@ Operator risk acceptance applies only to its named behavioral-confidence gaps. I
 
 ## Sources
 
-- [Released DCO workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/dco.yml)
-- [Released security workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/release-security.yml)
-- [Released public-review record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/PUBLIC-RELEASE-REVIEW-2026-07-17.md)
-- [Released public-review addendum](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/PUBLIC-RELEASE-REVIEW-ADDENDUM-2026-07-21.md)
-- [Released risk record and non-waivable gates](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
+- [Released DCO workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.github/workflows/dco.yml)
+- [Released security workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/.github/workflows/release-security.yml)
+- [Released public-review record](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/PUBLIC-RELEASE-REVIEW-2026-07-17.md)
+- [Released public-review addendum](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/PUBLIC-RELEASE-REVIEW-ADDENDUM-2026-07-21.md)
+- [Released risk record and non-waivable gates](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
 - **Current development:** [workflows on `main`](https://github.com/ZMS-Labs/epistemic-skills/tree/main/.github/workflows)

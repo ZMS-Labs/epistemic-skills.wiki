@@ -1,4 +1,4 @@
-> **Historical page.** `using-epistemic-skills` is not a live skill in v5.0.0. Use **`metacognate`**. Deleted in v5.0.0; evaluation corpora preserved at package level.
+> **Historical page.** `using-epistemic-skills` is not a live skill. Use **`metacognate`**. Deleted in v5.0.0; evaluation corpora preserved at package level.
 >
 > Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 
@@ -73,8 +73,8 @@ Member outputs remain authoritative: a rewritten request, focused inline derivat
 
 ## Canonical sources and evidence
 
-- [Router source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
-- [Routine fast path at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
-- [Epistemic flexibility controls at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/epistemic-flexibility.md)
-- [Proportionality smoke fixtures at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality)
-- [Epistemic-flexibility conformance fixtures at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/evals/epistemic-flexibility)
+- [Router source at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/SKILL.md)
+- [Routine fast path at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/routine-fast-path.md)
+- [Epistemic flexibility controls at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/reference/epistemic-flexibility.md)
+- [Proportionality smoke fixtures at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/evals/proportionality)
+- [Epistemic-flexibility conformance fixtures at v3.0.0](https://github.com/ZMS-Labs/epistemic-skills/tree/v3.0.0/plugins/epistemic-skills/skills/using-epistemic-skills/evals/epistemic-flexibility)

@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical source:** [released Open Questions source](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.4.0/plugins/epistemic-skills/skills/open-questions/SKILL.md)
+> **Canonical source:** [released Open Questions source](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/open-questions/SKILL.md)
 >
 > **v3.4.0 amendment:** 3.4.0 adds the frontier discipline for dependent docket items (ask only questions whose prerequisites are answered; recompute per round). The tagged SKILL.md is the sole contract; this page defers to it where they differ.
 >
@@ -48,4 +48,4 @@ Exit emits the collection's canonical 4-field stamp — `subject.ref` (the gated
 
 ## Provenance
 
-The two-mode structure, serial one-per-message walk, and run-length stopping criterion are grounded in the elicitation and saturation literature (structured interviews as the most effective elicitation technique; laddering and probing for answer-begotten questions; base-size/run-length stopping criteria in place of naive exhaustion; late-battery quality decay motivating triage order). The cited evidence run is recorded in the released design spec: [2026-07-29-open-questions-design.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.2.0/docs/superpowers/specs/2026-07-29-open-questions-design.md).
+The two-mode structure, serial one-per-message walk, and run-length stopping criterion are grounded in the elicitation and saturation literature (structured interviews as the most effective elicitation technique; laddering and probing for answer-begotten questions; base-size/run-length stopping criteria in place of naive exhaustion; late-battery quality decay motivating triage order). The cited evidence run is recorded in the released design spec: [2026-07-29-open-questions-design.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/superpowers/specs/2026-07-29-open-questions-design.md).

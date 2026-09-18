@@ -1,10 +1,10 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
 
 # Skill Catalog
 
-The released package has exactly **fourteen** skills: one entry point (`metacognate`) and thirteen disciplines. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
+The released package has exactly **fifteen** skills: one entry point (`metacognate`) and fourteen disciplines. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
 
 | Skill | Entry trigger | Purpose | Output | Guide |
 |---|---|---|---|---|
@@ -20,10 +20,13 @@ The released package has exactly **fourteen** skills: one entry point (`metacogn
 | `outsource` | Durable handoff to external model/agent/process | Repo-backed complete handoff | Exact-ref packet/pointer, or `BLOCKED` | [Guide](Skill-Outsource) |
 | `gauntlet` | High-stakes / irreversible / risky pre-merge gate | Multi-lens adversarial review of frozen subject | Conflict Ledger + GO/CONDITIONAL/NO-GO | [Guide](Skill-Gauntlet) |
 | `evidence-locked-uat` | Material UI acceptance or explicit UAT | Blinded acceptance from evidence | Packet + verdict; `INCONCLUSIVE` stays inconclusive | [Guide](Skill-Evidence-Locked-UAT) |
+| `manifest` | Work is mission-shaped: multi-session, consequential, cross-agent, or interruption-expensive; or the explicit phrase `manifest this` / `/manifest` | Custody a mission with recorded authority, durable checkpoints, drift re-anchoring, and independent acceptance | `mission-custody@1` records under `missions/<id>/`; acceptance requires an actor distinct from the one that did the work | [Guide](Skill-Manifest) |
 | `open-questions` | Exhaustive interview; un-best-guessable irreversible fork with operator present | Walk question ledger to empty/parked | Emptied-or-parked ledger + 4-field stamp | [Guide](Skill-Open-Questions) |
 | `context-audit` | Explicit audit; cross-layer instruction conflict; model-generation upgrade | Audit assembled instruction context | Cut list, conflict ledger, re-baseline watch | [Guide](Skill-Context-Audit) |
 
-**Craft doctrine (not disciplines):** intent-traced-merge and agent-interface-design live under [`plugins/epistemic-skills/reference/craft/`](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/reference/craft) (v4.0.0 demotion).
+`manifest` is the second skill you may invoke by name (`manifest this` / `/manifest`); every other discipline fires on its own description.
+
+**Craft doctrine (not disciplines):** intent-traced-merge and agent-interface-design live under [`plugins/epistemic-skills/reference/craft/`](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/reference/craft) (v4.0.0 demotion).
 
 ## Deleted in v5.0.0
 

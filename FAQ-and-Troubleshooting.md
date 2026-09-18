@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical sources:** [installation](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/README.md#installation-and-compatibility), [release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-5.0.0.md)
+> **Canonical sources:** [installation](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/README.md#installation-and-compatibility), [release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/RELEASE-5.0.0.md)
 
 # FAQ and Troubleshooting
 

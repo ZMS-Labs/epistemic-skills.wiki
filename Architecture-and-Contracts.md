@@ -15,14 +15,14 @@ epistemic-skills is one canonical collection of method files exposed through thi
 The collection sits beneath ordinary engineering workflow. It controls how an agent establishes, carries, challenges, and proves claims; it does not replace coding, testing, debugging, or planning workflows.
 
 ```text
-workflow-skill layer  <->  metacognate (entry / pairing judgment)  <->  thirteen disciplines
+workflow-skill layer  <->  metacognate (entry / pairing judgment)  <->  fourteen disciplines
 ```
 
 - [`metacognate`](Skill-Metacognate) is the only skill you invoke by name. It applies the routine gate, names the unanswerable condition when process is warranted, and hands control back. It never enumerates members.
 - Each discipline fires on its own frontmatter `description`. Selection belongs to those descriptions, not to an inventory-holding router.
 - Pairing with a workflow layer is a `metacognate` Tier 2 judgment at a moment — not a Helix pair table.
 - Routine work exits before either layer creates process artifacts. Absent triggers remain silent.
-- Generated [`ROUTING.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/ROUTING.md) is derived from `metadata.hands-to` and is not a firing surface.
+- Generated [`ROUTING.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/ROUTING.md) is derived from `metadata.hands-to` and is not a firing surface.
 
 ## Contract layers
 
@@ -36,7 +36,7 @@ workflow-skill layer  <->  metacognate (entry / pairing judgment)  <->  thirteen
 
 ## Packaging surfaces
 
-One canonical tree under `plugins/epistemic-skills/`; root symlinks and harness manifests are thin. See [Cross-Harness Packaging](Cross-Harness-Packaging) and the [README architecture section](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/README.md#architecture-and-source-policy).
+One canonical tree under `plugins/epistemic-skills/`; root symlinks and harness manifests are thin. See [Cross-Harness Packaging](Cross-Harness-Packaging) and the [README architecture section](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/README.md#architecture-and-source-policy).
 
 | Harness | Surface | Note |
 |---|---|---|
@@ -56,6 +56,6 @@ One canonical tree under `plugins/epistemic-skills/`; root symlinks and harness 
 
 ## Canonical references
 
-- [Released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
+- [Released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
 - [v5.0.0 design](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/superpowers/specs/2026-08-06-epistemic-skills-v5-design.md)
 - [RELEASING.md](https://github.com/ZMS-Labs/epistemic-skills/blob/main/RELEASING.md) (version-neutral procedure on `main`)

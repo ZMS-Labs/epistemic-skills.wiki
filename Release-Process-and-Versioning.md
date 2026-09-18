@@ -1,10 +1,14 @@
 > **Maintainer handbook:** current development
 >
-> **Released baseline:** [v5.0.0 release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-5.0.0.md)
+> **Released baseline:** [v6.0.0 release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/RELEASE-6.0.0.md)
 >
 > **Current development policy:** [`RELEASING.md` on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/RELEASING.md) is mutable, version-neutral, and controls the next release when it differs from this summary.
 >
-> **Honesty:** v5.0.0 published with item 6 PARTIALLY MET and item 8 WAIVED. Immutable tags are not moved; corrections ship under a new semantic version or mutable Release-body amend only.
+> **Honesty:** the gate vocabulary changed in v6.0.0. Numbered "items" became named gates **RG-1 … RG-9**, split into *integrity* gates (accuracy, version alignment, deterministic evidence, security and provenance) and the single *judgment* gate **RG-8** (independent publication review). **An owner exception can carry RG-8 and nothing else** — no authority in this repository waives an integrity gate.
+>
+> v6.0.0 published as an **exception release** under exactly that rule: four independent publication reviews returned NO-GO, no GO exists, and the owner overrode RG-8 with the five required disclosures recorded before the tag was created. v5.0.0 published earlier with item 6 PARTIALLY MET and item 8 WAIVED.
+>
+> Immutable tags are not moved; corrections ship under a new semantic version or a mutable Release-body amend only.
 
 # Release Process and Versioning
 
@@ -130,8 +134,8 @@ For v3.0.0 specifically, retain the two genuine P0 failures, the 88 zero-token A
 
 ## Sources
 
-- [Released v3.0.0 release policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/RELEASING.md)
-- [Released v3.0.0 notes](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-3.0.0.md)
-- [Released v3.0.0 machine-readable risk record](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
-- [Released v3.0.0 security workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/.github/workflows/release-security.yml)
+- [Released v3.0.0 release policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/RELEASING.md)
+- [Released v3.0.0 notes](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0.md)
+- [Released v3.0.0 machine-readable risk record](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0-RISK-ACCEPTANCE.json)
+- [Released v3.0.0 security workflow](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/.github/workflows/release-security.yml)
 - **Current development:** [release policy on `main`](https://github.com/ZMS-Labs/epistemic-skills/blob/main/RELEASING.md)

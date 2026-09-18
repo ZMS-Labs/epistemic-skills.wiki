@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical source:** [released recon source](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/SKILL.md)
+> **Canonical source:** [released recon source](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/recon/SKILL.md)
 >
 > **v4.0.0 consolidation:** recon consolidated the former blindspot-pass, wayfinding, and harvest-before-adopt skills (2026-08-04). Their names survive as recon's mode names, and their full methods are the mode files unchanged, moved with git history. The tagged v4.0.0 sources are the sole contract; this page defers to them where they differ.
 
@@ -18,9 +18,9 @@ Exactly one mode fires per subject; the core `SKILL.md` does only this routing, 
 
 | Subject in front of you | Mode | Former skill | Method file |
 |---|---|---|---|
-| One request/brief whose target, premises, or coupling are materially uncertain after the two-read micro-recon | **brief** | blindspot-pass ([historical guide](Skill-Blindspot-Pass)) | [`reference/mode-brief.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/reference/mode-brief.md) |
-| A large effort or backlog whose path holds unresolved decisions | **initiative** | wayfinding ([historical guide](Skill-Wayfinding)) | [`reference/mode-initiative.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/reference/mode-initiative.md) |
-| An external project overlapping something you already built or plan to build | **candidate** | harvest-before-adopt (no prior wiki page; see below) | [`reference/mode-candidate.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/reference/mode-candidate.md) |
+| One request/brief whose target, premises, or coupling are materially uncertain after the two-read micro-recon | **brief** | blindspot-pass ([historical guide](Skill-Blindspot-Pass)) | [`reference/mode-brief.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/recon/reference/mode-brief.md) |
+| A large effort or backlog whose path holds unresolved decisions | **initiative** | wayfinding ([historical guide](Skill-Wayfinding)) | [`reference/mode-initiative.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/recon/reference/mode-initiative.md) |
+| An external project overlapping something you already built or plan to build | **candidate** | harvest-before-adopt (no prior wiki page; see below) | [`reference/mode-candidate.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/recon/reference/mode-candidate.md) |
 
 A task can present two subjects — a fuzzy brief *about* adopting an external project fires candidate mode for the adopt question and brief mode for the request itself.
 
@@ -58,13 +58,13 @@ A task can present two subjects — a fuzzy brief *about* adopting an external p
 
 ## Historical guides
 
-[Blindspot Pass](Skill-Blindspot-Pass) and [Wayfinding](Skill-Wayfinding) are retained as historical guides to the brief and initiative methods; harvest-before-adopt had no standalone wiki page and is covered above. The mode files at the v4.0.0 tag are the former `SKILL.md` bodies, moved verbatim with git history. Per-mode trigger-and-scope batteries live under each mode's `evals/`; epoch results recorded there predate the consolidation and re-arm per [`docs/policy/EVIDENCE-POLICY.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/policy/EVIDENCE-POLICY.md).
+[Blindspot Pass](Skill-Blindspot-Pass) and [Wayfinding](Skill-Wayfinding) are retained as historical guides to the brief and initiative methods; harvest-before-adopt had no standalone wiki page and is covered above. The mode files at the v4.0.0 tag are the former `SKILL.md` bodies, moved verbatim with git history. Per-mode trigger-and-scope batteries live under each mode's `evals/`; epoch results recorded there predate the consolidation and re-arm per [`docs/policy/EVIDENCE-POLICY.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/policy/EVIDENCE-POLICY.md).
 
 ## Canonical sources and evidence
 
-- [Recon core at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/SKILL.md)
-- [Brief mode method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/reference/mode-brief.md)
-- [Initiative mode method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/reference/mode-initiative.md)
-- [Candidate mode method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/reference/mode-candidate.md)
-- [Capability partition reference at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/recon/reference/capability-partition.md)
-- [v4.0.0 release record (consolidation mapping and evidence posture)](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-4.0.0.md)
+- [Recon core at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/recon/SKILL.md)
+- [Brief mode method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/recon/reference/mode-brief.md)
+- [Initiative mode method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/recon/reference/mode-initiative.md)
+- [Candidate mode method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/recon/reference/mode-candidate.md)
+- [Capability partition reference at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/recon/reference/capability-partition.md)
+- [v4.0.0 release record (consolidation mapping and evidence posture)](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/docs/release/RELEASE-4.0.0.md)

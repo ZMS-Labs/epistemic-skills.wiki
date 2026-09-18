@@ -1,4 +1,4 @@
-> **Historical page.** `throwaway-prototyping` is not a live skill in v5.0.0. Use **`resolve (probe)`**. Consolidated in v4.0.0.
+> **Historical page.** `throwaway-prototyping` is not a live skill. Use **`resolve (probe)`**. Consolidated in v4.0.0.
 >
 > Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 

@@ -1,4 +1,4 @@
-> **Historical page.** `intent-traced-merge` is not a live skill in v5.0.0. Use **`reference/craft/intent-traced-merge.md`**. Demoted to craft doctrine in v4.0.0.
+> **Historical page.** `intent-traced-merge` is not a live skill. Use **`reference/craft/intent-traced-merge.md`**. Demoted to craft doctrine in v4.0.0.
 >
 > Body text below is retained for method vocabulary and migration; where it conflicts with a tagged `v5.0.0` contract, the tagged source controls.
 

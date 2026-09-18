@@ -1,12 +1,66 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v5.0.0/plugins/epistemic-skills/skills)
+> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
 >
-> Canonical release record: [v5.0.0 release notes](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-5.0.0.md).
+> Canonical release record: [v6.0.0 release notes](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/RELEASE-6.0.0.md).
 
 # Version History
 
 The Wiki is unversioned navigation over immutable released sources. For exact behavioral contracts, schemas, test results, and install coordinates, use the tagged repository—not this summary.
+
+## v6.0.0 — 2026-08-21 — the assurance release
+
+**Breaking. Published as an EXCEPTION RELEASE**, and the distinction is
+load-bearing: a *conforming* release carries a recorded `GO` from an independent
+publication gate on the exact candidate. **v6.0.0 has no such GO and never will.**
+
+Four independent reviews of the publication act were run across three model
+families. **All four returned NO-GO.** The owner overrode the judgment gate
+(RG-8) under a recorded exception, with the five required disclosures made in the
+release notes *before* the tag was created.
+
+What the NO-GOs were about matters as much as their count: **none of the four
+found a defect in the shipped skills.** Every P1 across all four concerned the
+release process, its paperwork, or its authority chain. Trust the artifact;
+discount the ceremony accordingly.
+
+The exception reaches **RG-8 only**. The integrity gates — accuracy, version
+alignment, deterministic evidence, security and provenance — were met on their
+own terms and were not waived. One of the four reviews found a false statement in
+the release note itself; it was deleted rather than waived, because an owner's
+signature on a false record makes it an attested false record.
+
+Ships fifteen skills — unchanged from v5.1.0. The major version marks:
+
+- **Security (es#137):** three P1 false-allow bypasses and four P2 refusal gaps
+  closed in the mission-custody guard. Paths the guard previously allowed are now
+  refused, failing closed with an explicit refusal.
+- **The v5 design commitments, completed and enforced:** `ROUTING.md` generated
+  from per-skill metadata and byte-verified; intrinsic evidence emission on every
+  skill; sentinel corpora for every skill; one source of truth for membership.
+- **A new assurance contract:** a candidate is sealed against an exact commit by
+  per-file digests, and the packet's readiness state cannot be reached by editing
+  a field.
+
+Standing obligations that publication did **not** discharge: the D8 cross-family
+consult (blocking for 6.1.0), `KL-SELF-GO`, and the four NO-GO verdicts
+themselves. Overriding a gate is not answering it.
+
+Sources:
+
+- [RELEASE-6.0.0.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/RELEASE-6.0.0.md)
+- [Publication record](https://github.com/ZMS-Labs/epistemic-skills/blob/main/docs/release/PUBLICATION-RECORD-6.0.0.md)
+- [Verdict lineage — all nine reviews](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/gauntlet-runs/V6-VERDICT-LINEAGE.md)
+
+## v5.1.0 — the mission-custody seat
+
+Adds `manifest`, bringing the collection to fifteen skills, and makes custody
+`verify` read-only. This is the release the handbook described as "current" for
+longer than it was — see the note at the foot of this page.
+
+Sources:
+
+- [RELEASE-5.1.0.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.1.0/docs/release/RELEASE-5.1.0.md)
 
 ## v5.0.0 — 2026-08-06 — the loop release
 
@@ -17,17 +71,17 @@ The Wiki is unversioned navigation over immutable released sources. For exact be
 - **Item 7** never assessed as a gate row.
 - **Item 8 WAIVED / NOT MET** (owner waiver; no publication Gauntlet GO).
 
-Fourteen skills: `metacognate` + thirteen disciplines. Deletes `using-epistemic-skills` and `helix`. Adds the operational loop: `watch`, `health`, `triage`, `did-it-land`.
+v5.0.0 shipped fourteen skills: `metacognate` + thirteen disciplines. Deletes `using-epistemic-skills` and `helix`. Adds the operational loop: `watch`, `health`, `triage`, `did-it-land`.
 
 Post-release independent review: **NO-GO** for retrospective certification. Corrective successor work (issues #104/#105, PR #107) landed on `main` after the immutable tag. Do not move the `v5.0.0` tag.
 
 Sources:
 
-- [RELEASE-5.0.0.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-5.0.0.md)
-- [Errata](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-5.0.0-ERRATA-2026-08-06.md)
-- [Post-release independent review](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/POST-RELEASE-INDEPENDENT-REVIEW-5.0.0-2026-08-06.md)
-- [Successor progress](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/SUCCESSOR-PROGRESS-104-105-2026-08-07.md)
-- [Design](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/superpowers/specs/2026-08-06-epistemic-skills-v5-design.md)
+- [RELEASE-5.0.0.md](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/RELEASE-5.0.0.md)
+- [Errata](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/RELEASE-5.0.0-ERRATA-2026-08-06.md)
+- [Post-release independent review](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/POST-RELEASE-INDEPENDENT-REVIEW-5.0.0-2026-08-06.md)
+- [Successor progress](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/release/SUCCESSOR-PROGRESS-104-105-2026-08-07.md)
+- [Design](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/superpowers/specs/2026-08-06-epistemic-skills-v5-design.md)
 
 ## v4.0.0 — 2026-08-04 — the consolidation release
 
@@ -99,3 +153,17 @@ The annotated `v3.0.0` tag and GitHub Release must agree with the final `main` c
 - [Executed consolidation plan at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/docs/superpowers/plans/2026-08-04-v4.0.0-consolidation.md)
 - [v3.0.0 release record](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/docs/release/RELEASE-3.0.0.md)
 - [v3.0.0 README](https://github.com/ZMS-Labs/epistemic-skills/blob/v3.0.0/README.md)
+
+## A note on this page's own history
+
+Between v5.0.0 and v6.0.0 this handbook described a superseded release as
+current, and the v5.1.0 pass was announced on the Home page but never completed —
+a banner for the new release was stacked on top of the old one rather than
+replacing it. That is why v6.0.0 shipped with the handbook still documenting a
+v5.0.0-era package, recorded as an erratum rather than as a pending task.
+
+The correction pass that produced this page also added
+`docs/wiki-updates/v6.0.0/check_wiki.py` to the repository: an oracle that checks
+skill inventory, version banners, spelled counts, link-text/URL version
+agreement, retired-seat tense, and live link resolution. The wiki had never had
+one, which is the actual reason drift accumulated for three major versions.

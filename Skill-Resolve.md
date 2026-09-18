@@ -1,6 +1,6 @@
-> **Applies to:** epistemic-skills v5.0.0
+> **Applies to:** epistemic-skills v6.0.0
 >
-> **Canonical source:** [released resolve source](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/SKILL.md)
+> **Canonical source:** [released resolve source](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/resolve/SKILL.md)
 >
 > **v4.0.0 consolidation:** resolve consolidated the former applying-formal-rigor, evidence-research, and throwaway-prototyping skills (2026-08-04). Their full methods are the instrument `METHOD.md` files unchanged, with their reference material, evals, and committed epoch results intact in each instrument's subtree. The tagged v4.0.0 sources are the sole contract; this page defers to them where they differ.
 
@@ -16,9 +16,9 @@ Ask, in cost order. Ordinary reading of the artifact is the routine path, not th
 
 | Question shape | Instrument | Former skill | Method file |
 |---|---|---|---|
-| A correctness, complexity, consistency, or measurable-property question with named theory behind it | **derivation** | applying-formal-rigor ([historical guide](Skill-Applying-Formal-Rigor)) | [`derivation/METHOD.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/derivation/METHOD.md) |
-| A scholarly premise, "studies show…", an imminent scholarly-connector call, or citation verification | **literature** | evidence-research ([historical guide](Skill-Evidence-Research)) | [`literature/METHOD.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/literature/METHOD.md) |
-| A disposable build would answer it faster than further derivation, literature, or debate | **probe** | throwaway-prototyping ([historical guide](Skill-Throwaway-Prototyping)) | [`probe/METHOD.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/probe/METHOD.md) |
+| A correctness, complexity, consistency, or measurable-property question with named theory behind it | **derivation** | applying-formal-rigor ([historical guide](Skill-Applying-Formal-Rigor)) | [`derivation/METHOD.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/resolve/derivation/METHOD.md) |
+| A scholarly premise, "studies show…", an imminent scholarly-connector call, or citation verification | **literature** | evidence-research ([historical guide](Skill-Evidence-Research)) | [`literature/METHOD.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/resolve/literature/METHOD.md) |
+| A disposable build would answer it faster than further derivation, literature, or debate | **probe** | throwaway-prototyping ([historical guide](Skill-Throwaway-Prototyping)) | [`probe/METHOD.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/plugins/epistemic-skills/skills/resolve/probe/METHOD.md) |
 
 Two instruments can fire in sequence: a derivation names an empirical premise, literature qualifies it, and the derivation closes; a probe answers what neither could. Each instrument keeps its own boundary, artifact, and handoff exactly as its `METHOD.md` defines.
 
@@ -55,13 +55,13 @@ Two instruments can fire in sequence: a derivation names an empirical premise, l
 
 ## Historical guides
 
-[Applying Formal Rigor](Skill-Applying-Formal-Rigor), [Evidence Research](Skill-Evidence-Research), and [Throwaway Prototyping](Skill-Throwaway-Prototyping) are retained as historical guides to the three instrument methods. The instrument `METHOD.md` files at the v4.0.0 tag are the former `SKILL.md` bodies, moved verbatim with git history; committed batteries and epoch results moved with their methods as historical evidence and re-arm per [`docs/policy/EVIDENCE-POLICY.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/policy/EVIDENCE-POLICY.md).
+[Applying Formal Rigor](Skill-Applying-Formal-Rigor), [Evidence Research](Skill-Evidence-Research), and [Throwaway Prototyping](Skill-Throwaway-Prototyping) are retained as historical guides to the three instrument methods. The instrument `METHOD.md` files at the v4.0.0 tag are the former `SKILL.md` bodies, moved verbatim with git history; committed batteries and epoch results moved with their methods as historical evidence and re-arm per [`docs/policy/EVIDENCE-POLICY.md`](https://github.com/ZMS-Labs/epistemic-skills/blob/v6.0.0/docs/policy/EVIDENCE-POLICY.md).
 
 ## Canonical sources and evidence
 
-- [Resolve core at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/SKILL.md)
-- [Derivation instrument method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/derivation/METHOD.md)
-- [Literature instrument method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/literature/METHOD.md)
-- [Probe instrument method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/probe/METHOD.md)
-- [Record validator at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/resolve/derivation/validate_record.py)
-- [v4.0.0 release record (consolidation mapping and evidence posture)](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/docs/release/RELEASE-4.0.0.md)
+- [Resolve core at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/resolve/SKILL.md)
+- [Derivation instrument method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/resolve/derivation/METHOD.md)
+- [Literature instrument method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/resolve/literature/METHOD.md)
+- [Probe instrument method at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/resolve/probe/METHOD.md)
+- [Record validator at v4.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/plugins/epistemic-skills/skills/resolve/derivation/validate_record.py)
+- [v4.0.0 release record (consolidation mapping and evidence posture)](https://github.com/ZMS-Labs/epistemic-skills/blob/v4.0.0/docs/release/RELEASE-4.0.0.md)
