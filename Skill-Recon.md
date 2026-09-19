@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# recon — map the territory before effort commits
+# Recon
 
-'Use when territory must be mapped before effort commits: a materially fuzzy or contradicted request after routine micro-recon cannot close it ("what am I missing", a brief naming things the first reads cannot find, hidden coupling, a pre-fan-out premise, an explicit recon request); a large foggy effort whose path holds unresolved decisions or a backlog encoding unmade decisions; or an external project overlapping something you already built where the question is adopt / replace / ignore ("should we use X instead", "does X make ours obsolete"). Three modes by subject: brief, initiative, external candidate. Do NOT fire on factual lookups, mechanical edits, bounded dispatches whose target and check are explicit, plans whose premises the first reads verified, choosing between candidates with no incumbent, or unfamiliarity alone — the two-read micro-recon retires that.'
+**Map unfamiliar or uncertain territory before committing effort.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/recon/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Recon checks whether a request describes the world that actually exists. It has three modes: clarify a fuzzy brief, map the decision dependencies of a large initiative, or examine an external project that overlaps existing work.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** Initial reads leave a material uncertainty about the target, hidden coupling, missing decisions, or what could be reused before adoption.
+
+**Use something simpler when:** A couple of ordinary reads settle the request, the target and check are explicit, or the only problem is unfamiliarity.
+
+### Illustrative request
+
+> Before replacing our import pipeline with this library, inspect the overlap, what we could reuse, and which adoption questions remain unresolved.
+
+**What a useful result looks like:** A corrected brief, a decision-dependency map, or a bounded adoption/harvest record with evidence and residual questions. The map helps the task owner choose the next authorized action.
+
+**Boundary:** Recon is read-only and ends at understanding. It neither runs an untrusted candidate nor decides adoption. Finding a possible repair does not make that repair part of the recon assignment.
+
+[Resolve](Skill-Resolve) settles an evidence question; [Open Questions](Skill-Open-Questions) helps the user decide consequential remaining forks.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/recon/SKILL.md) · [All methods](Skill-Catalog)

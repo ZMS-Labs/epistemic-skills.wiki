@@ -1,1 +1,1 @@
-Handbook for v7.0.0. [Canonical source](https://github.com/ZMS-Labs/epistemic-skills/tree/v7.0.0/plugins/epistemic-skills/skills) · [Release](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v7.0.0)
+Handbook describes [v7.0.0](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v7.0.0). Editorial source: [b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). [Released contracts](https://github.com/ZMS-Labs/epistemic-skills/tree/v7.0.0/plugins/epistemic-skills/skills).

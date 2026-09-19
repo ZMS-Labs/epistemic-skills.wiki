@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# manifest — mission custody (custodian)
+# Manifest
 
-Use when work is mission-shaped — multi-session, consequential, cross-agent, or interruption-expensive — or on the explicit phrase "manifest this" (also /manifest): open, resume, verify, or close a custodied mission with recorded authority, durable checkpoints, drift re-anchoring, and independent acceptance. Answers "will this survive interruption?", "who authorized this scope?", "what makes done defensible?". Do NOT fire for routine one-step work checkable in-session.
+**Give interruption-sensitive work a durable chain of custody.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/manifest/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Manifest records an explicitly bounded mission: authority, scope, protected state, receipted file effects, checkpoints, and the next permitted action. It supports opening, resuming, advancing, verifying, and closing that mission through a custody CLI.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** Work genuinely needs the mission-custody contract, or you explicitly ask to manifest it, and its acceptance path is available.
+
+**Use something simpler when:** An ordinary task or existing record is sufficient. Having several steps alone does not justify mission ceremony.
+
+### Illustrative request
+
+> Manifest this migration with the agreed scope and protected files, and checkpoint it so another session can resume safely.
+
+**What a useful result looks like:** Durable mission state and a resumable frontier. Resume checks receipted artifacts for drift; a clean check with no receipts proves no artifact coverage.
+
+**Boundary:** This opt-in custody contract requires a distinct accepting actor and cannot be bypassed with a renamed identity. Recorded authority alone does not enforce tool permissions: runtime blocking depends on installed, armed guards. Case-insensitive POSIX custody limits remain documented.
+
+[Decision Ledger](Skill-Decision-Ledger) preserves reasoning more lightly; [Write Goal](Skill-Write-Goal) defines done. See [known limitations](Testing-and-Evaluations).
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/manifest/SKILL.md) · [All methods](Skill-Catalog)

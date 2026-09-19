@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
 # Write Goal
 
-Use when the user explicitly asks to author, refine, or start a goal or define what counts as done. Draft the completion contract; adapt an authorized start to the actual native goal or loop surface. Ordinary tasks do not authorize goals, and budgets remain opt-in.
+**Define done, then adapt an authorized goal to the real host.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/write-goal/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Write Goal turns explicit intent into an observable completion contract: outcome, proof, boundaries, stop rules, and acceptable cost. Learning-first goals are available when the method or target is still uncertain.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** You explicitly ask to author or refine a goal, define completion, or activate a native persistent goal or loop.
+
+**Use something simpler when:** You have simply requested an ordinary task. A request to draft wording is not permission to start a persistent executor.
+
+### Illustrative request
+
+> Draft a goal for this import repair. Completion must include the original failing case and persisted output. Do not activate it yet.
+
+**What a useful result looks like:** A goal contract with primary proof, integrity checks, and source/scope evidence. When activation is authorized, the method inspects the actual host interface, constraints, existing goal state, and readback rather than assuming a universal slash command.
+
+**Boundary:** Budgets remain opt-in. Character limits and goal/loop capabilities must be verified for the current host; the skill does not claim portable native support or itself execute and accept the work.
+
+[Manifest](Skill-Manifest) manages mission custody; [Decision Ledger](Skill-Decision-Ledger) preserves consequential choices.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/write-goal/SKILL.md) · [All methods](Skill-Catalog)

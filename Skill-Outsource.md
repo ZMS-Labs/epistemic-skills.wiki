@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# Outsource — the repo is the memory, the prompt is the pointer
+# Outsource
 
-Use for a durable, target-readable external handoff or returned relay that must survive the originating chat. Publish authorized packets at immutable references and verify returned evidence. Ordinary local delegation or a same-session question needs no repository relay.
+**Make an external handoff understandable without the original chat.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/outsource/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Outsource packages a bounded assignment in a durable repository record at an immutable reference. It includes the current state, evidence, constraints, allowed actions, deliverables, and the required return format. The short prompt is a pointer to that complete packet.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** An external worker or reviewer must operate independently of the originating conversation, or a returned relay needs to be recorded and checked.
+
+**Use something simpler when:** You are delegating a small local subtask or asking a same-session question; neither needs a repository relay.
+
+### Illustrative request
+
+> Prepare a handoff for the external reviewer covering this API change, including the exact commit, unresolved concerns, and evidence required in the return.
+
+**What a useful result looks like:** A target-readable packet and concise prompt, or a named access/publication blocker. Returned material is retained and its claims verified under the repository's normal gates.
+
+**Boundary:** A local packet is not ready until it is committed, published within authority, and reachable to the intended target. Handoff preparation does not itself perform or certify the outsourced work.
+
+[Decision Ledger](Skill-Decision-Ledger) supports continuity; [Manifest](Skill-Manifest) adds a mission contract when that tier is actually needed.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/outsource/SKILL.md) · [All methods](Skill-Catalog)

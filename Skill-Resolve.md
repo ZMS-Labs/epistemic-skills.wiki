@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# resolve — settle the question with the cheapest sufficient instrument
+# Resolve
 
-'Use when a live question or material decision must be settled by evidence rather than assertion, and the choice of instrument matters: a bounded formal/correctness/complexity question, when a proposed design needs correctness confirmation or reversal, or a >=2-option design fork governed by theory (derivation); a premise resting on "the research says…", an imminent scholarly-connector call, or a citation-verification request (literature); or a question cheaper to answer by building a disposable probe than by more argument, derivation, or reading (probe). Do NOT fire when the routine bounded check already answers it, when the decision is pure preference with no measurable property, or to decorate a decision already made.'
+**Choose the evidence method that can actually settle the question.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/resolve/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Resolve selects among a derivation, literature investigation, or disposable probe. The choice follows the question, existing evidence, assurance need, and cost. These are instruments with different strengths, not a fixed ladder from light to heavy.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** A live correctness, research, or empirical question cannot be settled by an ordinary bounded read or check.
+
+**Use something simpler when:** The matter is pure preference, the direct check already answers it, or the decision is already made and the research would only decorate it.
+
+### Illustrative request
+
+> Can this queue design lose an acknowledged item during restart? Use the cheapest sufficient method to answer that specific question.
+
+**What a useful result looks like:** A supported answer, counterexample, or named limit, with the relevant derivation, claim-evidence matrix, or probe record. A probe declares its question and disposal boundary before execution.
+
+**Boundary:** A toy probe does not prove production behavior. A citation does not by itself verify a scientific claim. The resulting evidence informs the decision owner; it does not issue an implementation approval.
+
+[Recon](Skill-Recon) maps territory; [Gauntlet](Skill-Gauntlet) can adjudicate a consequential decision using the resulting evidence.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/resolve/SKILL.md) · [All methods](Skill-Catalog)

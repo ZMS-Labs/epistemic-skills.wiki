@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
 # Metacognate
 
-Use when the approach, assumptions, evidence, confidence or success criteria need examination, or when explicitly requested. Skip routine directly checkable work and settled user choices unless new evidence changes their basis.
+**Check whether the reasoning is aimed at the right outcome.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/metacognate/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Metacognate examines the approach, assumptions, evidence, confidence, and meaning of success. It can improve the question, expose a weak inference, suggest a more adequate check, or confirm that the existing approach is sound. Reflection has a purpose when its answer could change the work.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** A passing metric might be a poor substitute for the real outcome; evidence conflicts with a claim; or an uncertain assumption is steering the plan.
+
+**Use something simpler when:** The work is routine and directly checkable, or a user choice is settled and no relevant new evidence has appeared.
+
+### Illustrative request
+
+> Before we call this faster, examine whether our benchmark measures what users experience. Keep the agreed performance target.
+
+**What a useful result looks like:** A short explanation of the decisive assumption, what the evidence supports, and the resulting adjustment or no-change conclusion. The agent then returns to the task; it need not dispatch another skill.
+
+**Boundary:** A reflection cannot supply missing observations. A designated implementing reviewer may reflect on their own work, but must disclose shared context.
+
+[Perspective](Skill-Perspective) adds a focused external angle; [Resolve](Skill-Resolve) gathers the evidence a live question needs.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/metacognate/SKILL.md) · [All methods](Skill-Catalog)

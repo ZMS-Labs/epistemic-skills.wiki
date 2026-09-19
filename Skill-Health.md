@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# health — the state of a running system, and the honesty of the answer
+# Health
 
-Use when you need to know whether a running system is in the state it should be — "is everything OK", before a change with blast radius, after a restart or power event, or when a health claim is about to bear load and someone is about to act on "it is fine". Do NOT fire when a specific thing is already known broken and you want the cause, when one metric you could read directly would answer it, or when the question is about a change you are making rather than the state you are in.
+**Report what is working, what is degraded, and what could not be observed.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/health/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Health compares a declared set of running subjects against explicit bounds. It returns OK, WARN, CRITICAL, or UNKNOWN with the observations behind each result. An unreachable probe is an observation gap, not a healthy service.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** You need a current operational picture, including before a consequential change or after a restart.
+
+**Use something simpler when:** A specific failure is already known and you need its cause, or reading one directly available metric would answer the question.
+
+### Illustrative request
+
+> Check the services involved in this rollout against their declared readiness and latency bounds. Include anything you cannot observe.
+
+**What a useful result looks like:** A time-scoped readout with subject coverage, measured values, applicable bounds, and unknowns. A roll-up cannot silently remove failed probes or imply unexamined services were healthy.
+
+**Boundary:** A healthy service may still be using stale configuration. Health assesses current state and does not diagnose a fault or authorize repairs.
+
+[Triage](Skill-Triage) investigates a known failure; [Did It Land](Skill-Did-It-Land) checks a change; [Watch](Skill-Watch) commissions observation between sessions.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/health/SKILL.md) · [All methods](Skill-Catalog)

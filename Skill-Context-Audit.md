@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# context-audit — audit the assembled context, not a file
+# Context Audit
 
-'Use when auditing the instruction context an agent actually receives — on explicit request ("audit my context/CLAUDE.md/system prompt", "context audit", "prune my instructions"), when a cross-layer instruction conflict is detected mid-task (two active layers direct incompatible behavior), or after a model-generation upgrade invalidates guardrails written for a weaker model. Do NOT fire for auditing the prose quality of one document (ordinary editing), for designing NEW tool/agent interfaces (that is interface craft doctrine, not context hygiene), for pre-work recon on a task brief (recon owns the territory; this skill audits the map), or for tuning a prompt to improve the output of one specific task (that is prompt engineering, not context hygiene).'
+**Inspect the instructions the agent actually receives.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/context-audit/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Context Audit examines interactions among project rules, user guidance, skill descriptions, hooks, memory, and other accessible instruction layers. Its useful unit is the assembled context: two individually sensible files can still give conflicting directions.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** Active layers disagree, you explicitly request an instruction audit, or a model change makes an old guardrail worth testing again.
+
+**Use something simpler when:** You only want prose editing, a better prompt for one task, or a review of an unfamiliar project.
+
+### Illustrative request
+
+> Find why the agent keeps asking for permission after I have already authorized this task. Trace the conflicting instruction layers.
+
+**What a useful result looks like:** A scoped inventory, supported conflict or duplication findings, and a reviewable proposed change with rollback and regression conditions. It distinguishes source files, installed copies, observed loading, and actual application.
+
+**Boundary:** Unobservable layers stay unobserved; an audit cannot certify them. Generated or governance instructions require maintenance at the proper source. Fewer tokens alone do not prove that a cut improves behavior.
+
+[Metacognate](Skill-Metacognate) examines reasoning; [Did It Land](Skill-Did-It-Land) checks whether a corrected instruction reached its consumer.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/context-audit/SKILL.md) · [All methods](Skill-Catalog)

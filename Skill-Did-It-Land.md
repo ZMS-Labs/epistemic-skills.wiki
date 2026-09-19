@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# Did It Land: observe the intended effect at its consumer
+# Did It Land
 
-Use when a change is believed applied and something now depends on it being true — after a deploy, a config edit, a guard or hook installation, a merge, or a fix about to be called done. Also fires when a check is green but its oracle only read source. Do NOT fire when the change is local, reversible and directly observable in the same breath as making it, when nothing yet depends on it having landed, or when you are still deciding what to change.
+**Verify the effect where the change is actually consumed.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/did-it-land/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Did It Land follows a change beyond the edited source to its consumer: the loaded plugin, running service, rendered interface, or distributed artifact. It asks what observable result would differ if the change had not taken effect.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** A deploy, configuration, guard, merge, or fix is about to support a completion claim and its effect is not directly established.
+
+**Use something simpler when:** The local reversible change is already directly observable as it is made, or you are still deciding what to change.
+
+### Illustrative request
+
+> The new rule is committed. Confirm that this agent session actually loads it and describe what remains unverified.
+
+**What a useful result looks like:** LANDED, REVERTED, or UNVERIFIED, scoped to the observed consumer and time. Present effect, persistence across a relevant restart or reconciliation, and future overwrite risk are reported separately.
+
+**Boundary:** A successful command, diff, or source-only test cannot prove runtime effect. REVERTED requires an observed undo after an observed landing; merely identifying overwrite risk is insufficient.
+
+[Health](Skill-Health) checks current operating state; [Evidence-Locked UAT](Skill-Evidence-Locked-UAT) evaluates material user-facing acceptance.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/did-it-land/SKILL.md) · [All methods](Skill-Catalog)

@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# Using Epistemic Skills
+# Epistemic
 
-Use when beginning work with Epistemic Skills, resuming without its usage guidance, or explicitly asked how to use the suite. Apply relevant methods as their conditions arise; do not repeat setup when current guidance is already loaded.
+**Use the suite without turning every task into a ceremony.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/epistemic/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Begin with the usage guidance, then let the task determine which methods matter. The entry explains discovery, actual instruction loading, visible acknowledgment, and continuing the original authorized work. It does not choose every method or create a task ledger.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** You are beginning with the suite, have lost its usage guidance after context changes, or explicitly want to understand how to use it.
+
+**Use something simpler when:** The guidance is already loaded and nothing relevant changed. Any substantive method can also be invoked directly.
+
+### Illustrative request
+
+> Use Epistemic Skills for this task. Load the methods that apply, briefly tell me what they contributed, and carry the authorized work through verification.
+
+**What a useful result looks like:** The agent loads applicable instructions, reports substantive contributions briefly, and continues. A useful acknowledgment says what a method examined or changed; a startup banner alone proves neither application nor benefit.
+
+**Boundary:** Metacognate examines reasoning; this entry establishes usage. Native invocation and automatic loading depend on the host.
+
+[Start here](Start-Here) · [Metacognate](Skill-Metacognate)
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/epistemic/SKILL.md) · [All methods](Skill-Catalog)

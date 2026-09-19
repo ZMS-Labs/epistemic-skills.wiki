@@ -1,13 +1,24 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
+> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
-# open-questions — walk the ledger to empty
+# Open Questions
 
-'Use when the operator asks to be interviewed about open questions or decisions — "ask me open questions one by one until none remain", "walk me through the open decisions", "interview me until nothing is left" — or when a load-bearing fork is irreversible or high-blast-radius, cannot be safely best-guessed, and the operator is interactively present. Do NOT fire for design-stage dialogue while a workflow design skill is running (that skill owns its own questioning), for producing the initial question list on a fuzzy brief (recon owns the territory; this skill consumes its Questions output), for goal-shaping (write-goal owns that), or when the operator is absent — park reversible forks on best-guess defaults and proceed, and HOLD (escalate, never default through) any irreversible fork that cannot be safely best-guessed.'
+**Resolve the decisions that genuinely belong to the user.**
 
-Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/open-questions/SKILL.md) before applying it.
-Use its required inputs, reusable evidence, stopping rule and return boundary.
-Acknowledge actual use and continue the authorized task when the method returns.
-The canonical source includes the full method, output contract and limitations.
+Open Questions runs a visible, bounded interview. An explicit request can ask to exhaust the material question set. An automatically triggered interview stays focused on a consequential fork that cannot safely be inferred.
 
-[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
+**Use it when:** You ask to be interviewed, or an irreversible or high-impact user-owned choice blocks work and you are available to answer.
+
+**Use something simpler when:** The agent can research the fact itself, a routine reversible default is sufficient, or a design or goal-authoring method already owns the conversation.
+
+### Illustrative request
+
+> Walk me through the remaining rollout decisions one at a time. Reuse what we already agreed and start with decisions that other answers depend on.
+
+**What a useful result looks like:** A visible docket of resolved, deferred, struck, and held decisions. The interview ends when the scoped questions are exhausted and the closing probe finds nothing, or when the user releases it.
+
+**Boundary:** Releasing the interview does not grant missing authority for a consequential act. Independent authorized work continues while only the affected action remains held.
+
+[Recon](Skill-Recon) discovers uncertain territory; [Write Goal](Skill-Write-Goal) owns goal-shaping questions.
+
+[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/open-questions/SKILL.md) · [All methods](Skill-Catalog)
