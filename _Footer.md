@@ -1,1 +1,1 @@
-Handbook navigation for [epistemic-skills v6.0.0](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v6.0.0) · [canonical repository](https://github.com/ZMS-Labs/epistemic-skills) · Versioned repository contracts control. · v6.0.0 is an **exception release** — see [Version History](Version-History).
+Handbook for v7.0.0. [Canonical source](https://github.com/ZMS-Labs/epistemic-skills/tree/v7.0.0/plugins/epistemic-skills/skills) · [Release](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v7.0.0)

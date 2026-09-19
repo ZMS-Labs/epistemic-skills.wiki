@@ -1,40 +1,13 @@
-> **Applies to:** epistemic-skills v6.0.0
->
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
->
-> Post-release corrective work fixed the inert≠installed state machine; see tagged SKILL.md and successor progress notes.
+> **Applies to:** epistemic-skills v7.0.0.
+> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
 
-# Watch
+# watch — commission and prove an external observer
 
-## What it does
+Use to commission or re-prove an external watch when a bound must be noticed between sessions. This skill specifies the bound, substrate, destination, kill switch, safe proof crossing, and alert receipt; it does not itself watch. Do NOT use for a current-state readout, diagnosis of a known crossing, auto-remediation, or a condition nobody will act on.
 
-Specifies and **proves** an external watcher that notices a crossed bound while nobody is looking. The skill is not itself a scheduler, probe, or alerting service.
+Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/watch/SKILL.md) before applying it.
+Use its required inputs, reusable evidence, stopping rule and return boundary.
+Acknowledge actual use and continue the authorized task when the method returns.
+The canonical source includes the full method, output contract and limitations.
 
-A watcher that has never fired is not a watcher. `PROVEN` requires explicitly enabling the external mechanism, crossing the bound on purpose, and receiving the alert.
-
-| State | Meaning |
-|---|---|
-| `DECLARED` | Bound, probe, destination, kill switch written down |
-| `INERT` | Mechanism prepared/deployed but deliberately disabled — **not installed** |
-| `PROVEN` | Enabled, proof-fired, alert received — the only "installed/watching" state |
-| `SUSPECT` | Probe/delivery/proof failed or expired — treated as an alert |
-
-## Use it when
-
-- Something must be noticed between runs.
-- First symptom of a condition would otherwise be an outage.
-- An existing watcher must be proven to still fire.
-
-## Do not use it when
-
-- You want the current state right now → [`health`](Skill-Health).
-- The condition is already known crossed and the cause is wanted → [`triage`](Skill-Triage).
-- Nothing would change by learning about it late.
-
-## Related
-
-- Hands to: [`triage`](Skill-Triage), [`decision-ledger`](Skill-Decision-Ledger)
-
-## Canonical sources
-
-- [SKILL.md at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/watch/SKILL.md)
+[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)

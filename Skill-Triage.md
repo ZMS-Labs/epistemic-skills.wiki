@@ -1,37 +1,13 @@
-> **Applies to:** epistemic-skills v6.0.0
->
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
+> **Applies to:** epistemic-skills v7.0.0.
+> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
 
-# Triage
+# Triage: investigate the failure and return to the authorized task
 
-## What it does
+Use when a specific failure or unexpected behavior needs causal investigation. Reuse an adequate known diagnosis. Do not run a second investigation merely to apply a fix, or use diagnosis-only authority to authorize repair.
 
-Finds the cause of a known failure and stops there. A cause is established only by an observation that would have come out differently if the cause were something else. Fitting the symptom is not enough.
+Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/triage/SKILL.md) before applying it.
+Use its required inputs, reusable evidence, stopping rule and return boundary.
+Acknowledge actual use and continue the authorized task when the method returns.
+The canonical source includes the full method, output contract and limitations.
 
-| Verdict | Meaning |
-|---|---|
-| `CAUSE` | Observation distinguishes this cause |
-| `NARROWED` | Some candidates eliminated; cause not isolated |
-| `UNKNOWN` | Could not observe enough |
-| `NOT-BROKEN` | Report was wrong; subject within bounds |
-
-## Use it when
-
-- A specific subject is known broken or degraded and the cause is not established.
-- A check went red, a deploy failed, a service is unreachable.
-- A health readout named something wrong.
-
-## Do not use it when
-
-- You do not yet know whether anything is wrong → [`health`](Skill-Health).
-- The cause is already established and you are applying the fix.
-- The question is about a change you are making rather than a failure you face.
-
-## Related
-
-- Hands to: [`decision-ledger`](Skill-Decision-Ledger)
-- After a fix lands, verify with [`did-it-land`](Skill-Did-It-Land)
-
-## Canonical sources
-
-- [SKILL.md at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/triage/SKILL.md)
+[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)

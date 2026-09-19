@@ -1,50 +1,28 @@
-> **Applies to:** epistemic-skills v6.0.0
->
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
+> **Applies to:** epistemic-skills v7.0.0.
+> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
 
-# Skill Catalog
+# Skill catalog
 
-The released package has exactly **fifteen** skills: one entry point (`metacognate`) and fourteen disciplines. Descriptions below summarize released triggers; the linked guide and tagged `SKILL.md` control.
+Seventeen skills: one usage entry and sixteen disciplines. Compatibility aliases
+and lens-library entries do not add canonical skills. Applicability below comes
+from canonical descriptions; these summaries do not replace method loading.
 
-| Skill | Entry trigger | Purpose | Output | Guide |
-|---|---|---|---|---|
-| `metacognate` | Approach uncertain; claim about to bear load; observation contradicts a tool; resume from summary | Decide how much process this deserves — usually none — and hand control back | Unanswerable condition + named discipline; silence when routine clears | [Guide](Skill-Metacognate) |
-| `health` | State of a running system wanted, or a health claim about to bear load | Probe declared subjects against declared bounds; say what could not be reached | Per-subject `OK`/`WARN`/`CRITICAL`/`UNKNOWN`; roll-up with any `UNKNOWN` is at best `UNKNOWN` | [Guide](Skill-Health) |
-| `triage` | Specific subject broken/degraded; cause not established | Eliminate candidates by observation, cheapest discriminator first | `CAUSE`/`NARROWED`/`UNKNOWN`/`NOT-BROKEN` with discriminating observation | [Guide](Skill-Triage) |
-| `did-it-land` | Change believed applied and something depends on it | Observe the runtime; re-check past the revert window | `LANDED`/`REVERTED`/`UNVERIFIED` | [Guide](Skill-Did-It-Land) |
-| `watch` | Bound must be noticed while unattended; watcher must be proven | Specify and prove an external watcher | `DECLARED`/`INERT`/`PROVEN`/`SUSPECT`; never "installed" before first proof fire | [Guide](Skill-Watch) |
-| `recon` | Territory must be mapped before effort commits (brief / initiative / candidate) | Read, decompose, or harvest — understanding only | Rewritten request; decision map + fog-free tickets; harvest record | [Guide](Skill-Recon) |
-| `resolve` | Live question needs an instrument (derivation / literature / probe) | Settle with the cheapest sufficient instrument | Derivation or formal record; claim-evidence matrix; recorded probe answer | [Guide](Skill-Resolve) |
-| `write-goal` | Explicit durable goal / completion contract | Bind intent to proof, scope, blockers, stop rule | Approved goal contract | [Guide](Skill-Write-Goal) |
-| `decision-ledger` | Consequential uncovered moment needs durability; resume depends on remembered state | Persist the gap; re-anchor on resume | Artifact reference or `ledger-entry@1`; state digest; never a verdict | [Guide](Skill-Decision-Ledger) |
-| `outsource` | Durable handoff to external model/agent/process | Repo-backed complete handoff | Exact-ref packet/pointer, or `BLOCKED` | [Guide](Skill-Outsource) |
-| `gauntlet` | High-stakes / irreversible / risky pre-merge gate | Multi-lens adversarial review of frozen subject | Conflict Ledger + GO/CONDITIONAL/NO-GO | [Guide](Skill-Gauntlet) |
-| `evidence-locked-uat` | Material UI acceptance or explicit UAT | Blinded acceptance from evidence | Packet + verdict; `INCONCLUSIVE` stays inconclusive | [Guide](Skill-Evidence-Locked-UAT) |
-| `manifest` | Work is mission-shaped: multi-session, consequential, cross-agent, or interruption-expensive; or the explicit phrase `manifest this` / `/manifest` | Custody a mission with recorded authority, durable checkpoints, drift re-anchoring, and independent acceptance | `mission-custody@1` records under `missions/<id>/`; acceptance requires an actor distinct from the one that did the work | [Guide](Skill-Manifest) |
-| `open-questions` | Exhaustive interview; un-best-guessable irreversible fork with operator present | Walk question ledger to empty/parked | Emptied-or-parked ledger + 4-field stamp | [Guide](Skill-Open-Questions) |
-| `context-audit` | Explicit audit; cross-layer instruction conflict; model-generation upgrade | Audit assembled instruction context | Cut list, conflict ledger, re-baseline watch | [Guide](Skill-Context-Audit) |
-
-`manifest` is the second skill you may invoke by name (`manifest this` / `/manifest`); every other discipline fires on its own description.
-
-**Craft doctrine (not disciplines):** intent-traced-merge and agent-interface-design live under [`plugins/epistemic-skills/reference/craft/`](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/reference/craft) (v4.0.0 demotion).
-
-## Deleted in v5.0.0
-
-| Former skill | Replacement | Historical guide |
+| Functional label | Invocation | Applicability |
 |---|---|---|
-| `using-epistemic-skills` | `metacognate` | [Using Epistemic Skills](Skill-Using-Epistemic-Skills) |
-| `helix` | `metacognate` Tier 2 pairing judgment (not a pair table) | [Helix: Central Passage](Helix-Central-Passage) |
-
-## Consolidated names (v3.x → v4.0.0, still current vocabulary)
-
-| v3.x skill | Current home | Historical guide |
-|---|---|---|
-| `blindspot-pass` | `recon` — brief mode | [Blindspot Pass](Skill-Blindspot-Pass) |
-| `wayfinding` | `recon` — initiative mode | [Wayfinding](Skill-Wayfinding) |
-| `harvest-before-adopt` | `recon` — candidate mode | [Recon](Skill-Recon) |
-| `applying-formal-rigor` | `resolve` — derivation | [Applying Formal Rigor](Skill-Applying-Formal-Rigor) |
-| `evidence-research` | `resolve` — literature | [Evidence Research](Skill-Evidence-Research) |
-| `throwaway-prototyping` | `resolve` — probe | [Throwaway Prototyping](Skill-Throwaway-Prototyping) |
-| `continuity-verify` | `decision-ledger` — resume mode | [Continuity Verify](Skill-Continuity-Verify) |
-
-Routine work is not a fifteenth skill. [Choosing a Skill](Choosing-a-Skill) and [Workflow Recipes](Workflow-Recipes) provide task-first routes.
+| [context-audit — audit the assembled context, not a file](Skill-Context-Audit) | `context-audit` | 'Use when auditing the instruction context an agent actually receives — on explicit request ("audit my context/CLAUDE.md/system prompt", "context audit", "prune my instructions"), when a cross-layer instruction conflict is detected mid-task (two active layers direct incompatible behavior), or after a model-generation upgrade invalidates guardrails written for a weaker model. Do NOT fire for auditing the prose quality of one document (ordinary editing), for designing NEW tool/agent interfaces (that is interface craft doctrine, not context hygiene), for pre-work recon on a task brief (recon owns the territory; this skill audits the map), or for tuning a prompt to improve the output of one specific task (that is prompt engineering, not context hygiene).' |
+| [Decision Ledger — persist the decision once, where its consumer can find it](Skill-Decision-Ledger) | `decision-ledger` | Use to persist consequential decisions, assumptions, or recurring corrections without an adequate durable home; resume work from prior-state claims; or compare an original prediction with an observed outcome. Reuse sufficient ADRs and task records, recheck load-bearing facts, and preserve provenance and revisit conditions. Records inform; they never authorize. |
+| [Did It Land: observe the intended effect at its consumer](Skill-Did-It-Land) | `did-it-land` | Use when a change is believed applied and something now depends on it being true — after a deploy, a config edit, a guard or hook installation, a merge, or a fix about to be called done. Also fires when a check is green but its oracle only read source. Do NOT fire when the change is local, reversible and directly observable in the same breath as making it, when nothing yet depends on it having landed, or when you are still deciding what to change. |
+| [Using Epistemic Skills](Skill-Epistemic) | `epistemic` | Use when beginning work with Epistemic Skills, resuming without its usage guidance, or explicitly asked how to use the suite. Apply relevant methods as their conditions arise; do not repeat setup when current guidance is already loaded. |
+| [Evidence-Locked UAT](Skill-Evidence-Locked-UAT) | `evidence-locked-uat` | Use for material rendered interaction or outcome acceptance, or explicit UAT. Routine reversible presentation edits use a bounded preview check. |
+| [Gauntlet — plural scrutiny and adjudication](Skill-Gauntlet) | `gauntlet` | Use for plural scrutiny and reasoned adjudication of a consequential proposal or open decision, or when explicitly requested. Use Perspective for a focused concern; skip routine reversible work, ordinary code review and reproducible-failure triage. |
+| [health — the state of a running system, and the honesty of the answer](Skill-Health) | `health` | Use when you need to know whether a running system is in the state it should be — "is everything OK", before a change with blast radius, after a restart or power event, or when a health claim is about to bear load and someone is about to act on "it is fine". Do NOT fire when a specific thing is already known broken and you want the cause, when one metric you could read directly would answer it, or when the question is about a change you are making rather than the state you are in. |
+| [manifest — mission custody (custodian)](Skill-Manifest) | `manifest` | Use when work is mission-shaped — multi-session, consequential, cross-agent, or interruption-expensive — or on the explicit phrase "manifest this" (also /manifest): open, resume, verify, or close a custodied mission with recorded authority, durable checkpoints, drift re-anchoring, and independent acceptance. Answers "will this survive interruption?", "who authorized this scope?", "what makes done defensible?". Do NOT fire for routine one-step work checkable in-session. |
+| [Metacognate](Skill-Metacognate) | `metacognate` | Use when the approach, assumptions, evidence, confidence or success criteria need examination, or when explicitly requested. Skip routine directly checkable work and settled user choices unless new evidence changes their basis. |
+| [open-questions — walk the ledger to empty](Skill-Open-Questions) | `open-questions` | 'Use when the operator asks to be interviewed about open questions or decisions — "ask me open questions one by one until none remain", "walk me through the open decisions", "interview me until nothing is left" — or when a load-bearing fork is irreversible or high-blast-radius, cannot be safely best-guessed, and the operator is interactively present. Do NOT fire for design-stage dialogue while a workflow design skill is running (that skill owns its own questioning), for producing the initial question list on a fuzzy brief (recon owns the territory; this skill consumes its Questions output), for goal-shaping (write-goal owns that), or when the operator is absent — park reversible forks on best-guess defaults and proceed, and HOLD (escalate, never default through) any irreversible fork that cannot be safely best-guessed.' |
+| [Outsource — the repo is the memory, the prompt is the pointer](Skill-Outsource) | `outsource` | Use for a durable, target-readable external handoff or returned relay that must survive the originating chat. Publish authorized packets at immutable references and verify returned evidence. Ordinary local delegation or a same-session question needs no repository relay. |
+| [Perspective](Skill-Perspective) | `perspective` | Use when a focused concern, assumption or tradeoff would benefit from a different evidence-based lens, or on explicit request. Do not convene a panel for routine work or treat lens count as adjudication. |
+| [recon — map the territory before effort commits](Skill-Recon) | `recon` | 'Use when territory must be mapped before effort commits: a materially fuzzy or contradicted request after routine micro-recon cannot close it ("what am I missing", a brief naming things the first reads cannot find, hidden coupling, a pre-fan-out premise, an explicit recon request); a large foggy effort whose path holds unresolved decisions or a backlog encoding unmade decisions; or an external project overlapping something you already built where the question is adopt / replace / ignore ("should we use X instead", "does X make ours obsolete"). Three modes by subject: brief, initiative, external candidate. Do NOT fire on factual lookups, mechanical edits, bounded dispatches whose target and check are explicit, plans whose premises the first reads verified, choosing between candidates with no incumbent, or unfamiliarity alone — the two-read micro-recon retires that.' |
+| [resolve — settle the question with the cheapest sufficient instrument](Skill-Resolve) | `resolve` | 'Use when a live question or material decision must be settled by evidence rather than assertion, and the choice of instrument matters: a bounded formal/correctness/complexity question, when a proposed design needs correctness confirmation or reversal, or a >=2-option design fork governed by theory (derivation); a premise resting on "the research says…", an imminent scholarly-connector call, or a citation-verification request (literature); or a question cheaper to answer by building a disposable probe than by more argument, derivation, or reading (probe). Do NOT fire when the routine bounded check already answers it, when the decision is pure preference with no measurable property, or to decorate a decision already made.' |
+| [Triage: investigate the failure and return to the authorized task](Skill-Triage) | `triage` | Use when a specific failure or unexpected behavior needs causal investigation. Reuse an adequate known diagnosis. Do not run a second investigation merely to apply a fix, or use diagnosis-only authority to authorize repair. |
+| [watch — commission and prove an external observer](Skill-Watch) | `watch` | Use to commission or re-prove an external watch when a bound must be noticed between sessions. This skill specifies the bound, substrate, destination, kill switch, safe proof crossing, and alert receipt; it does not itself watch. Do NOT use for a current-state readout, diagnosis of a known crossing, auto-remediation, or a condition nobody will act on. |
+| [Write Goal](Skill-Write-Goal) | `write-goal` | Use when the user explicitly asks to author, refine, or start a goal or define what counts as done. Draft the completion contract; adapt an authorized start to the actual native goal or loop surface. Ordinary tasks do not authorize goals, and budgets remain opt-in. |

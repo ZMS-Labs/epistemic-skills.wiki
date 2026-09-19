@@ -1,37 +1,13 @@
-> **Applies to:** epistemic-skills v6.0.0
->
-> **Canonical source:** [released skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v6.0.0/plugins/epistemic-skills/skills)
+> **Applies to:** epistemic-skills v7.0.0.
+> Source checks, loaded context, exercised workflows and comparative benefit are distinct.
 
-# Health
+# health — the state of a running system, and the honesty of the answer
 
-## What it does
+Use when you need to know whether a running system is in the state it should be — "is everything OK", before a change with blast radius, after a restart or power event, or when a health claim is about to bear load and someone is about to act on "it is fine". Do NOT fire when a specific thing is already known broken and you want the cause, when one metric you could read directly would answer it, or when the question is about a change you are making rather than the state you are in.
 
-Reports whether a running system is in the state it should be — and for each part of that answer, whether you actually looked. A roll-up containing any `UNKNOWN` is itself at best `UNKNOWN`. Absence of evidence never renders as healthy.
+Read the [canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/health/SKILL.md) before applying it.
+Use its required inputs, reusable evidence, stopping rule and return boundary.
+Acknowledge actual use and continue the authorized task when the method returns.
+The canonical source includes the full method, output contract and limitations.
 
-| State | Meaning |
-|---|---|
-| `OK` | Probed, within declared bounds |
-| `WARN` | Probed, outside a soft bound |
-| `CRITICAL` | Probed, outside a hard bound or required service down |
-| `UNKNOWN` | Could not probe — never rendered as `OK` |
-
-## Use it when
-
-- You need the current state of a running system.
-- Before a change with blast radius, after restart/power events.
-- A health claim is about to bear load.
-
-## Do not use it when
-
-- A specific thing is already known broken and you want the cause → [`triage`](Skill-Triage).
-- One metric you could read directly would answer it.
-- The question is about a change you are making rather than the state you are in.
-
-## Related
-
-- Hands to: [`triage`](Skill-Triage), [`decision-ledger`](Skill-Decision-Ledger)
-- Loop partners: [`watch`](Skill-Watch), [`did-it-land`](Skill-Did-It-Land)
-
-## Canonical sources
-
-- [SKILL.md at v5.0.0](https://github.com/ZMS-Labs/epistemic-skills/blob/v5.0.0/plugins/epistemic-skills/skills/health/SKILL.md)
+[Choose a skill](Skill-Catalog) · [Current evidence](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md)
