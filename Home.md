@@ -1,9 +1,9 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
+> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
 # Better reasoning. Observable results.
 
-![Epistemic Skills: a visual introduction to evidence, judgment, and continuity](https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/assets/epistemic-cover.svg)
+![Epistemic Skills: a visual introduction to evidence, judgment, and continuity](https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/7901ded23f222a710fb080bca405f0d12ed0584e/docs/assets/epistemic-cover.svg)
 
 Epistemic Skills gives AI agents practical methods for knowing what they know, checking what they claim, and preserving the reasoning another session will need. “Epistemic” means concerned with knowledge: what supports a conclusion, where uncertainty remains, and what would change our mind.
 
@@ -18,7 +18,7 @@ The suite has **seventeen skills: one usage entry and sixteen substantive discip
 | Understand the engineering choices | [Design rationale](Design-Rationale) |
 | Inspect what has actually been verified | [Testing and evidence](Testing-and-Evaluations) |
 | Install or resolve a host issue | [Installation](Installation-and-Harness-Compatibility) · [Troubleshooting](FAQ-and-Troubleshooting) |
-| Change the project responsibly | [Maintainer guide — current development](https://github.com/ZMS-Labs/epistemic-skills/blob/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/MAINTAINING.md) |
+| Change the project responsibly | [Maintainer guide (editorial snapshot)](https://github.com/ZMS-Labs/epistemic-skills/blob/7901ded23f222a710fb080bca405f0d12ed0584e/docs/MAINTAINING.md) |
 
 ### One small example
 

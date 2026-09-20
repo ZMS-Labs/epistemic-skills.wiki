@@ -1,5 +1,5 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
+> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
 # Why the project is shaped this way
 
@@ -31,4 +31,4 @@ Tests can check schemas, routing, refusal conditions, generated artifacts, and k
 
 The v7 comparison produced **zero valid pairs**. These design choices are reasoned engineering decisions, not a demonstrated claim that v7 improves task success. See [Testing and evidence](Testing-and-Evaluations).
 
-For the source architecture and maintenance map, use [the maintainer guide — current development](https://github.com/ZMS-Labs/epistemic-skills/blob/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/MAINTAINING.md). Canonical behavior remains defined by the [v7.0.0 skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v7.0.0/plugins/epistemic-skills/skills).
+For the source architecture and maintenance map, use [the maintainer guide — current development](https://github.com/ZMS-Labs/epistemic-skills/blob/7901ded23f222a710fb080bca405f0d12ed0584e/docs/MAINTAINING.md). Canonical behavior remains defined by the [v7.0.0 skill tree](https://github.com/ZMS-Labs/epistemic-skills/tree/v7.0.0/plugins/epistemic-skills/skills).

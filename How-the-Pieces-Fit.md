@@ -1,11 +1,11 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
+> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
 # Different questions need different methods
 
 The suite is organized around decisions an agent must make, not around a compulsory workflow. A method returns its result to the task owner, who continues the authorized work. The map below shows relationships, not a required sequence.
 
-![Method families: frame the question, examine a decision, verify an outcome, and carry work forward. Choose the method for the question; these are not mandatory stages.](https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/assets/method-map.svg)
+![Method families: frame the question, examine a decision, verify an outcome, and carry work forward. Choose the method for the question; these are not mandatory stages.](https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/7901ded23f222a710fb080bca405f0d12ed0584e/docs/assets/method-map.svg)
 
 *The diagram is a current editorial documentation asset. [The catalog](Skill-Catalog) provides the full text equivalent and links to every method.*
 

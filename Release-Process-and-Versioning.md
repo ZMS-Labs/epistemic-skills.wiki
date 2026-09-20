@@ -1,5 +1,5 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
+> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
 # Follow the identity from source to publication
 
@@ -32,4 +32,4 @@ This handbook explains v7.0.0 behavior while allowing clearer examples and navig
 
 An updated handbook does not prove a user's installation upgraded. Installation, loaded context, and exercised behavior require their own observations. See [installation](Installation-and-Harness-Compatibility) and [the evidence guide](Testing-and-Evaluations).
 
-Future releases follow the [release policy — current development](https://github.com/ZMS-Labs/epistemic-skills/blob/b2c7270ee53142046e1fda38980053d2dd7906fb/RELEASING.md), with their own source identity and evidence.
+Future releases follow the [release policy — current development](https://github.com/ZMS-Labs/epistemic-skills/blob/7901ded23f222a710fb080bca405f0d12ed0584e/RELEASING.md), with their own source identity and evidence.

@@ -1,5 +1,5 @@
 > **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit b2c7270ee531](https://github.com/ZMS-Labs/epistemic-skills/tree/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
+> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
 
 # What the evidence establishes
 
@@ -25,4 +25,4 @@ The [exact release gate receipt](https://github.com/ZMS-Labs/epistemic-skills/re
 - **Host application:** the [host coverage record](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-host-coverage.md) distinguishes observed discovery from unexercised loading and workflows.
 - **Acceptance calibration:** deterministic UAT record judging does not establish that all observations are correct or empirically calibrated.
 
-For reproducing checks after a change, see [the maintainer guide — current development](https://github.com/ZMS-Labs/epistemic-skills/blob/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/MAINTAINING.md). Retain historical failures and scope; add new evidence instead of silently overwriting them.
+For reproducing checks after a change, see [the maintainer guide — current development](https://github.com/ZMS-Labs/epistemic-skills/blob/7901ded23f222a710fb080bca405f0d12ed0584e/docs/MAINTAINING.md). Retain historical failures and scope; add new evidence instead of silently overwriting them.

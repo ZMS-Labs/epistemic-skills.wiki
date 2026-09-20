@@ -22,6 +22,6 @@
 
 **Maintain and verify**
 
-- [Maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/b2c7270ee53142046e1fda38980053d2dd7906fb/docs/MAINTAINING.md)
+- [Maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/7901ded23f222a710fb080bca405f0d12ed0584e/docs/MAINTAINING.md)
 - [Testing and Evaluations](Testing-and-Evaluations)
 - [Release Process and Versioning](Release-Process-and-Versioning)
