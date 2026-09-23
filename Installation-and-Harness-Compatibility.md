@@ -1,6 +1,6 @@
 # Install once, verify what your host actually loads
 
-Use the [v7.0.0 installation instructions](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/README.md#installation-and-compatibility) for the immutable release and the [published release assets](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v7.0.0) for generated bundles. The [publication receipt](https://github.com/ZMS-Labs/epistemic-skills/releases/download/v7.0.0/publication-receipt.json) binds the tag, source, checks, and artifacts.
+Use the [v7.1.0 installation instructions](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/README.md#installation-and-compatibility) for the immutable release and the [published release assets](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v7.1.0) for generated bundles. The [publication receipt](https://github.com/ZMS-Labs/epistemic-skills/releases/download/v7.1.0/publication-receipt.json) binds the tag, source, checks, and artifacts.
 
 ### What to verify
 

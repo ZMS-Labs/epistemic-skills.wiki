@@ -1,8 +1,8 @@
 # Reusable methods for AI agents
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/49a83ac47c76aa666438f964d5629185d9f8e31e/docs/assets/epistemic-cover-mobile.svg">
-  <img src="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/49a83ac47c76aa666438f964d5629185d9f8e31e/docs/assets/epistemic-cover.svg" alt="Epistemic Skills cover: “Check the cause before naming it. Confirm the change before calling it done.” A branching diagram leads from a question to an observation and then to a supported next step." width="1280">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/146f2bb3c95f884206895ad360d81ddb9a589950/docs/assets/epistemic-cover-mobile.svg">
+  <img src="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/146f2bb3c95f884206895ad360d81ddb9a589950/docs/assets/epistemic-cover.svg" alt="Epistemic Skills cover: “Check the cause before naming it. Confirm the change before calling it done.” A branching diagram leads from a question to an observation and then to a supported next step." width="1280">
 </picture>
 
 Epistemic Skills is a set of written methods for AI agents: the AI tools that carry out a multi-step task on their own. The methods help an agent investigate a failure, compare options and check whether a change worked. “Epistemic” means concerned with knowledge: what supports a conclusion, where uncertainty remains, and what would change our mind.
@@ -30,6 +30,6 @@ Triage did one job inside the task, and the agent mentioned it in a sentence bef
 | See why it is built this way | [Design Rationale](Design-Rationale) |
 | See what has been tested and what has not | [Testing and Evaluations](Testing-and-Evaluations) |
 | Install it or fix a setup problem | [Installation and Harness Compatibility](Installation-and-Harness-Compatibility) · [FAQ and Troubleshooting](FAQ-and-Troubleshooting) |
-| Maintain or change the project | [Maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/49a83ac47c76aa666438f964d5629185d9f8e31e/docs/MAINTAINING.md) |
+| Maintain or change the project | [Maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/146f2bb3c95f884206895ad360d81ddb9a589950/docs/MAINTAINING.md) |
 
-[v7.0.0 release notes](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v7.0.0) · [Publication record (JSON file)](https://github.com/ZMS-Labs/epistemic-skills/releases/download/v7.0.0/publication-receipt.json) · [Core Concepts](Core-Concepts)
+[v7.1.0 release notes](https://github.com/ZMS-Labs/epistemic-skills/releases/tag/v7.1.0) · [Publication record (JSON file)](https://github.com/ZMS-Labs/epistemic-skills/releases/download/v7.1.0/publication-receipt.json) · [Core Concepts](Core-Concepts)

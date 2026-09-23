@@ -18,4 +18,4 @@ Resolve selects among a derivation, literature investigation, or disposable prob
 
 [Recon](Skill-Recon) maps territory; [Gauntlet](Skill-Gauntlet) can adjudicate a consequential decision using the resulting evidence.
 
-[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/resolve/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.1.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills/resolve/SKILL.md) · [All methods](Skill-Catalog)

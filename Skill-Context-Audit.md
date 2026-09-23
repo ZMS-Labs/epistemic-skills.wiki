@@ -18,4 +18,4 @@ Context Audit examines interactions among project rules, user guidance, skill de
 
 [Metacognate](Skill-Metacognate) examines reasoning; [Did It Land](Skill-Did-It-Land) checks whether a corrected instruction reached its consumer.
 
-[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/context-audit/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.1.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills/context-audit/SKILL.md) · [All methods](Skill-Catalog)

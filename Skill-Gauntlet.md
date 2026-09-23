@@ -18,4 +18,4 @@ Gauntlet examines a common, versioned subject through distinct evaluative questi
 
 [Perspective](Skill-Perspective) handles focused examination; [Resolve](Skill-Resolve) can supply missing decision evidence.
 
-[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.1.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills/gauntlet/SKILL.md) · [All methods](Skill-Catalog)

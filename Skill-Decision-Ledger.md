@@ -18,4 +18,4 @@ Decision Ledger has three modes: persist a consequential decision, re-anchor pri
 
 [Manifest](Skill-Manifest) adds mission custody; [Write Goal](Skill-Write-Goal) defines the completion contract.
 
-[Read the canonical v7.0.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.1.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills/decision-ledger/SKILL.md) · [All methods](Skill-Catalog)
