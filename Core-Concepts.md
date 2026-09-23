@@ -1,6 +1,3 @@
-> **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
-
 # Five ideas that make the methods useful
 
 ### 1. Name the claim before choosing the check
@@ -33,7 +30,7 @@ Briefly state actual skill use and its contribution, then continue the original 
 |---|---|
 | “The tool exited successfully.” | What effect did the consumer exhibit? |
 | “The report sounds convincing.” | Which observation distinguishes this explanation? |
-| “We saved the decision.” | Can the next consumer find its basis and know when to revisit it? |
+| “We saved the decision.” | Can the next session or reader find its basis and know when to revisit it? |
 | “No alert arrived.” | Was the full observation and delivery path proved? |
 
-[Glossary](Glossary) · [How the pieces fit](How-the-Pieces-Fit) · [Worked examples](Workflow-Recipes)
+[Glossary](Glossary) · [How the Pieces Fit](How-the-Pieces-Fit) · [Workflow Recipes](Workflow-Recipes)

@@ -1,6 +1,3 @@
-> **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
-
 # A small glossary
 
 These terms name practical distinctions used throughout the handbook.
@@ -27,4 +24,4 @@ These terms name practical distinctions used throughout the handbook.
 
 A receipt's existence does not make every claim inside it true. A lens name does not create professional credentials. A copied instruction does not prove the host loaded or applied it.
 
-[Core concepts](Core-Concepts) explains the reasoning behind these distinctions.
+[Core Concepts](Core-Concepts) explains the reasoning behind these distinctions.

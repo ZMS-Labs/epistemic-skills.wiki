@@ -1,6 +1,3 @@
-> **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
-
 # Watch
 
 **Commission and prove a real observer that survives the session.**

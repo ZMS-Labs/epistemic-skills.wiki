@@ -1,11 +1,8 @@
-> **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
-
 # Resolve
 
 **Choose the evidence method that can actually settle the question.**
 
-Resolve selects among a derivation, literature investigation, or disposable probe. The choice follows the question, existing evidence, assurance need, and cost. These are instruments with different strengths, not a fixed ladder from light to heavy.
+Resolve selects among a derivation, literature investigation, or disposable probe. The choice follows the question, existing evidence, assurance need, and cost.
 
 **Use it when:** A live correctness, research, or empirical question cannot be settled by an ordinary bounded read or check.
 

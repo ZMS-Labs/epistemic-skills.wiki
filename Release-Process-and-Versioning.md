@@ -1,6 +1,3 @@
-> **Applies to:** epistemic-skills v7.0.0.
-> **Editorial source:** [documentation commit 7901ded23f22](https://github.com/ZMS-Labs/epistemic-skills/tree/7901ded23f222a710fb080bca405f0d12ed0584e/docs/handbook/pages). Documentation improvements do not change the released skill contracts.
-
 # Follow the identity from source to publication
 
 A release should let a reader answer: which source was reviewed, which checks ran, what was published, and which limitations remained? For v7, the [final publication receipt](https://github.com/ZMS-Labs/epistemic-skills/releases/download/v7.0.0/publication-receipt.json) joins those identities.
@@ -24,12 +21,12 @@ flowchart LR
 | [v7.0.0 release policy](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/RELEASING.md) | Rules governing this publication |
 | [Pre-publication implementation packet](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-evidence.md) | Earlier implementation evidence and the then-open gates |
 
-The release notes match their committed source. Annotated tags remain fixed. Later documentation improvements belong to the current handbook and wiki history; they do not change the released code or rewrite old evidence.
+The v7.0.0 release notes match their committed source. Annotated tags remain fixed. Later documentation improvements belong to the current handbook and wiki history; they do not change the released code or rewrite old evidence.
 
 ### Documentation can improve between releases
 
-This handbook explains v7.0.0 behavior while allowing clearer examples and navigation after publication. Canonical method links stay pinned to that release. Links labeled **current development** point to maintained repository documents that may evolve. The wiki is a separate Git repository, so publication and live verification are distinct from a source commit.
+This handbook explains v7.0.0 behavior while allowing clearer examples and navigation after publication. Canonical method links stay pinned to that release. Links to other repository documents, such as the maintainer guide and the release policy, point to those documents as they stood at the source commit named in the footer; newer versions may exist on the main branch. The wiki is a separate Git repository, so publication and live verification are distinct from a source commit.
 
-An updated handbook does not prove a user's installation upgraded. Installation, loaded context, and exercised behavior require their own observations. See [installation](Installation-and-Harness-Compatibility) and [the evidence guide](Testing-and-Evaluations).
+An updated handbook does not prove a user's installation upgraded. Installation, loaded context, and exercised behavior require their own observations. See [Installation and Harness Compatibility](Installation-and-Harness-Compatibility) and [Testing and Evaluations](Testing-and-Evaluations).
 
-Future releases follow the [release policy — current development](https://github.com/ZMS-Labs/epistemic-skills/blob/7901ded23f222a710fb080bca405f0d12ed0584e/RELEASING.md), with their own source identity and evidence.
+Future releases follow the [release policy](https://github.com/ZMS-Labs/epistemic-skills/blob/49a83ac47c76aa666438f964d5629185d9f8e31e/RELEASING.md), with their own source identity and evidence.

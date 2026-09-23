@@ -6,9 +6,9 @@
 
 **Use the skills**
 
-- [Workflow Recipes](Workflow-Recipes)
 - [Skill Catalog](Skill-Catalog)
 - [How the Pieces Fit](How-the-Pieces-Fit)
+- [Workflow Recipes](Workflow-Recipes)
 
 **Understand the design**
 
@@ -22,6 +22,6 @@
 
 **Maintain and verify**
 
-- [Maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/7901ded23f222a710fb080bca405f0d12ed0584e/docs/MAINTAINING.md)
+- [Maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/49a83ac47c76aa666438f964d5629185d9f8e31e/docs/MAINTAINING.md)
 - [Testing and Evaluations](Testing-and-Evaluations)
 - [Release Process and Versioning](Release-Process-and-Versioning)
