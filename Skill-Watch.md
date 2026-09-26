@@ -18,4 +18,4 @@ Watch defines the condition that matters, the external mechanism that checks it,
 
 [Health](Skill-Health) observes now; [Triage](Skill-Triage) investigates a reported failure.
 
-[Read the canonical v7.1.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills/watch/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.2.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.2.0/plugins/epistemic-skills/skills/watch/SKILL.md) · [All methods](Skill-Catalog)

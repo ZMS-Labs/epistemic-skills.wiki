@@ -18,4 +18,4 @@ Perspective brings a different question to the current work: can this be reverse
 
 [Metacognate](Skill-Metacognate) examines the reasoning itself; [Gauntlet](Skill-Gauntlet) adjudicates a consequential common subject.
 
-[Read the canonical v7.1.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills/perspective/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.2.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.2.0/plugins/epistemic-skills/skills/perspective/SKILL.md) · [All methods](Skill-Catalog)

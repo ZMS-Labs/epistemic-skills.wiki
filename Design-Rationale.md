@@ -28,4 +28,4 @@ Tests can check schemas, routing, refusal conditions, generated artifacts, and k
 
 The v7 comparison produced zero valid pairs, so nothing measured yet shows that v7 helps agents finish tasks more often. The table above gives the reason for each choice, and [Testing and Evaluations](Testing-and-Evaluations) has the evidence so far.
 
-For the source architecture and maintenance map, use [the maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/146f2bb3c95f884206895ad360d81ddb9a589950/docs/MAINTAINING.md). Canonical behavior remains defined by the [v7.1.0 skill tree](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills).
+For the source architecture and maintenance map, use [the maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/21944a68251b9d932161d86345302415496b4263/docs/MAINTAINING.md). Canonical behavior remains defined by the [v7.2.0 skill tree](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.2.0/plugins/epistemic-skills/skills).

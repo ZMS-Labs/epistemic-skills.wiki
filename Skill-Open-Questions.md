@@ -18,4 +18,4 @@ Open Questions runs a visible, bounded interview. An explicit request can ask to
 
 [Recon](Skill-Recon) discovers uncertain territory; [Write Goal](Skill-Write-Goal) owns goal-shaping questions.
 
-[Read the canonical v7.1.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills/open-questions/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.2.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.2.0/plugins/epistemic-skills/skills/open-questions/SKILL.md) · [All methods](Skill-Catalog)

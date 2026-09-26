@@ -4,6 +4,8 @@
 
 Resolve selects among a derivation, literature investigation, or disposable probe. The choice follows the question, existing evidence, assurance need, and cost.
 
+For research-gap questions, its literature method builds a coverage map from the retrieved papers, labels sparse cells as potential gaps, and checks them with a validation search before proposing a focused question. An empty cell does not establish that no research exists.
+
 **Use it when:** A live correctness, research, or empirical question cannot be settled by an ordinary bounded read or check.
 
 **Use something simpler when:** The matter is pure preference, the direct check already answers it, or the decision is already made and the research would only decorate it.
@@ -18,4 +20,4 @@ Resolve selects among a derivation, literature investigation, or disposable prob
 
 [Recon](Skill-Recon) maps territory; [Gauntlet](Skill-Gauntlet) can adjudicate a consequential decision using the resulting evidence.
 
-[Read the canonical v7.1.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.1.0/plugins/epistemic-skills/skills/resolve/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.2.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.2.0/plugins/epistemic-skills/skills/resolve/SKILL.md) · [All methods](Skill-Catalog)
