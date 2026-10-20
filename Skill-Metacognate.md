@@ -18,4 +18,4 @@ Metacognate examines the approach, assumptions, evidence, confidence, and meanin
 
 [Perspective](Skill-Perspective) adds a focused external angle; [Resolve](Skill-Resolve) gathers the evidence a live question needs.
 
-[Read the canonical v7.2.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.2.0/plugins/epistemic-skills/skills/metacognate/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.3.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.3.0/plugins/epistemic-skills/skills/metacognate/SKILL.md) · [All methods](Skill-Catalog)

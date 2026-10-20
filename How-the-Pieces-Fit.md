@@ -3,8 +3,8 @@
 Each method answers a different question an agent runs into. A method hands its result back to whoever owns the task, and they carry on with the work they were asked to do. The map groups the methods by the kind of question they answer.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/21944a68251b9d932161d86345302415496b4263/docs/assets/method-map-mobile.svg">
-  <img src="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/21944a68251b9d932161d86345302415496b4263/docs/assets/method-map.svg" alt="Method map in four groups. Frame the question: Metacognate, Recon, Resolve and Open Questions. Examine a decision: Perspective and Gauntlet. Verify an outcome: Health, Triage, Did It Land, Watch and Evidence-Locked UAT. Carry work forward: Write Goal, Decision Ledger, Manifest, Outsource and Context Audit. Epistemic is the shared usage guide. You can pick any method; the groups are not stages." width="1280">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/6f31811a173967568513d5deec316199c2df7669/docs/assets/method-map-mobile.svg">
+  <img src="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/6f31811a173967568513d5deec316199c2df7669/docs/assets/method-map.svg" alt="Method map in four groups. Frame the question: Metacognate, Recon, Resolve and Open Questions. Examine a decision: Perspective and Gauntlet. Verify an outcome: Health, Triage, Did It Land, Watch and Evidence-Locked UAT. Carry work forward: Write Goal, Decision Ledger, Manifest, Outsource and Context Audit. Epistemic is the shared usage guide. You can pick any method; the groups are not stages." width="1280">
 </picture>
 
 *The [Skill Catalog](Skill-Catalog) lists the same groups in text, with a link to every method.*

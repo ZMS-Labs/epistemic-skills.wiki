@@ -18,4 +18,4 @@ Did It Land follows a change beyond the edited source to its consumer: the loade
 
 [Health](Skill-Health) checks current operating state; [Evidence-Locked UAT](Skill-Evidence-Locked-UAT) evaluates material user-facing acceptance.
 
-[Read the canonical v7.2.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.2.0/plugins/epistemic-skills/skills/did-it-land/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical v7.3.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.3.0/plugins/epistemic-skills/skills/did-it-land/SKILL.md) · [All methods](Skill-Catalog)

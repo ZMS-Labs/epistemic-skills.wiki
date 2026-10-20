@@ -28,4 +28,4 @@ The [designated review](https://github.com/ZMS-Labs/epistemic-skills/releases/do
 - Host application: the [host coverage record](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.0.0/docs/release/v7-host-coverage.md) distinguishes observed discovery from unexercised loading and workflows.
 - Acceptance calibration: deterministic UAT record judging does not establish that all observations are correct or empirically calibrated.
 
-For reproducing checks after a change, see [the maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/21944a68251b9d932161d86345302415496b4263/docs/MAINTAINING.md). Retain historical failures and scope; add new evidence instead of silently overwriting them.
+For reproducing checks after a change, see [the maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/6f31811a173967568513d5deec316199c2df7669/docs/MAINTAINING.md). Retain historical failures and scope; add new evidence instead of silently overwriting them.
