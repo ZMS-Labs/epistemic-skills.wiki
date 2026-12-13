@@ -14,8 +14,8 @@ Health compares a declared set of running subjects against explicit bounds. It r
 
 **What a useful result looks like:** A time-scoped readout with subject coverage, measured values, applicable bounds, and unknowns. A roll-up cannot silently remove failed probes or imply unexamined services were healthy.
 
-**Boundary:** A healthy service may still be using stale configuration. Health assesses current state and does not diagnose a fault or authorize repairs.
+In the [catalog exercise](Start-Here#try-a-local-repair) the worker answers requests, but the pear is missing. The same response establishes availability and a failure of the content check. A count of two would still pass for two apples. Once you know which condition failed, investigate its cause within the task's authority.
 
 [Triage](Skill-Triage) investigates a known failure; [Did It Land](Skill-Did-It-Land) checks a change; [Watch](Skill-Watch) commissions observation between sessions.
 
-[Read the canonical v7.3.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.3.0/plugins/epistemic-skills/skills/health/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v8.0.0/plugins/epistemic-skills/skills/health/SKILL.md) · [All methods](Skill-Catalog)

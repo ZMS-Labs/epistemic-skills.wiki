@@ -14,8 +14,10 @@ Metacognate examines the approach, assumptions, evidence, confidence, and meanin
 
 **What a useful result looks like:** A short explanation of the decisive assumption, what the evidence supports, and the resulting adjustment or no-change conclusion. The agent then returns to the task; it need not dispatch another skill.
 
-**Boundary:** A reflection cannot supply missing observations. A designated implementing reviewer may reflect on their own work, but must disclose shared context.
+When would a better measurement still miss the goal? A perfectly measured server response time tells you little about waiting for the page to become usable. Reframe that question around the user. If you already measure time to usability but the timer starts too late, fix the measurement instead.
+
+A reflection cannot supply missing observations. A reviewer examining their own implementation must disclose that relationship.
 
 [Perspective](Skill-Perspective) adds a focused external angle; [Resolve](Skill-Resolve) gathers the evidence a live question needs.
 
-[Read the canonical v7.3.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.3.0/plugins/epistemic-skills/skills/metacognate/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v8.0.0/plugins/epistemic-skills/skills/metacognate/SKILL.md) · [All methods](Skill-Catalog)

@@ -3,8 +3,8 @@
 Each method answers a different question an agent runs into. A method hands its result back to whoever owns the task, and they carry on with the work they were asked to do. The map groups the methods by the kind of question they answer.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/6f31811a173967568513d5deec316199c2df7669/docs/assets/method-map-mobile.svg">
-  <img src="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/6f31811a173967568513d5deec316199c2df7669/docs/assets/method-map.svg" alt="Method map in four groups. Frame the question: Metacognate, Recon, Resolve and Open Questions. Examine a decision: Perspective and Gauntlet. Verify an outcome: Health, Triage, Did It Land, Watch and Evidence-Locked UAT. Carry work forward: Write Goal, Decision Ledger, Manifest, Outsource and Context Audit. Epistemic is the shared usage guide. You can pick any method; the groups are not stages." width="1280">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/5421d7c744d3e7faa557854d8eb8ebd4bbf1da75/docs/assets/method-map-mobile.svg">
+  <img src="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/5421d7c744d3e7faa557854d8eb8ebd4bbf1da75/docs/assets/method-map.svg" alt="Method map in four groups. Frame the question: Metacognate, Recon, Resolve and Open Questions. Examine a decision: Perspective and Gauntlet. Verify an outcome: Health, Triage, Did It Land, Watch and Evidence-Locked UAT. Carry work forward: Write Goal, Decision Ledger, Manifest, Outsource and Context Audit. Epistemic is the shared usage guide. You can pick any method; the groups are not stages." width="1280">
 </picture>
 
 *The [Skill Catalog](Skill-Catalog) lists the same groups in text, with a link to every method.*
@@ -33,7 +33,7 @@ Perspective can use one lens or several. Gauntlet adds more: every review looks 
 
 Decision Ledger keeps the reasoning behind an important decision where a later session can find it and recheck it. If a decision record, issue or plan already holds that reasoning, it reuses that record instead of starting a new one.
 
-Manifest is heavier, and it is used only when you opt in. It keeps a formal mission record, with a receipt for each file change made through it, and someone other than the agent that did the work must accept the mission before it closes.
+Manifest applies when you request custody or the work requires it under existing authority. It keeps a formal mission record and a receipt for each file change made through it. Someone other than the agent that did the work must accept the mission before it closes. Using a second agent alone creates no such requirement.
 
 Write Goal writes down what counts as done. It turns that into a goal or loop in your agent's app only if you allow it.
 

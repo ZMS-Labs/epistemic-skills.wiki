@@ -14,8 +14,8 @@ Context Audit examines interactions among project rules, user guidance, skill de
 
 **What a useful result looks like:** A scoped inventory, supported conflict or duplication findings, and a reviewable proposed change with rollback and regression conditions. It distinguishes source files, installed copies, observed loading, and actual application.
 
-**Boundary:** Unobservable layers stay unobserved; an audit cannot certify them. Generated or governance instructions require maintenance at the proper source. Fewer tokens alone do not prove that a cut improves behavior.
+Before removing an apparent duplicate, verify that the remaining copy reaches the agent before the decision on every relevant path. For example, a reminder delivered after tool selection is too late to help choose the tool. If you cannot verify coverage or restore the original, return the finding and leave the instructions in place.
 
 [Metacognate](Skill-Metacognate) examines reasoning; [Did It Land](Skill-Did-It-Land) checks whether a corrected instruction reached its consumer.
 
-[Read the canonical v7.3.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.3.0/plugins/epistemic-skills/skills/context-audit/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v8.0.0/plugins/epistemic-skills/skills/context-audit/SKILL.md) · [All methods](Skill-Catalog)

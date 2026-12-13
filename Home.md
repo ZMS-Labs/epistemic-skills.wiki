@@ -1,13 +1,13 @@
 # Reusable methods for AI agents
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/6f31811a173967568513d5deec316199c2df7669/docs/assets/epistemic-cover-mobile.svg">
-  <img src="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/6f31811a173967568513d5deec316199c2df7669/docs/assets/epistemic-cover.svg" alt="Epistemic Skills cover: “Check the cause before naming it. Confirm the change before calling it done.” A branching diagram leads from a question to an observation and then to a supported next step." width="1280">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/5421d7c744d3e7faa557854d8eb8ebd4bbf1da75/docs/assets/epistemic-cover-mobile.svg">
+  <img src="https://raw.githubusercontent.com/ZMS-Labs/epistemic-skills/5421d7c744d3e7faa557854d8eb8ebd4bbf1da75/docs/assets/epistemic-cover.svg" alt="Epistemic Skills cover: “Check the cause before naming it. Confirm the change before calling it done.” A branching diagram leads from a question to an observation and then to a supported next step." width="1280">
 </picture>
 
 Epistemic Skills is a set of written methods for AI agents: the AI tools that carry out a multi-step task on their own. The methods help an agent investigate a failure, compare options and check whether a change worked. “Epistemic” means concerned with knowledge: what supports a conclusion, where uncertainty remains, and what would change our mind.
 
-Version 7.3 adds bounded Consensus research Threads for scholarly synthesis, with exact document preservation and independent primary-source checks. Publication status comes from the actual tag, Release and attached receipts; handbook source alone does not establish it.
+Version 8 lets you [try a repair locally](Start-Here#try-a-local-repair) and [check the evidence](Testing-and-Evaluations) behind a method. See what a running program actually reads, then try a restart. A fix that works once can still disappear.
 
 There are seventeen skills: one usage guide and sixteen methods for specific jobs. Use the one that fits the question in front of you, and only as deeply as the task needs. Routine work still gets to be routine.
 
@@ -32,6 +32,6 @@ Triage did one job inside the task, and the agent mentioned it in a sentence bef
 | See why it is built this way | [Design Rationale](Design-Rationale) |
 | See what has been tested and what has not | [Testing and Evaluations](Testing-and-Evaluations) |
 | Install it or fix a setup problem | [Installation and Harness Compatibility](Installation-and-Harness-Compatibility) · [FAQ and Troubleshooting](FAQ-and-Troubleshooting) |
-| Maintain or change the project | [Maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/6f31811a173967568513d5deec316199c2df7669/docs/MAINTAINING.md) |
+| Maintain or change the project | [Maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/5421d7c744d3e7faa557854d8eb8ebd4bbf1da75/docs/MAINTAINING.md) |
 
-[7.3 release preparation](https://github.com/ZMS-Labs/epistemic-skills/blob/6f31811a173967568513d5deec316199c2df7669/docs/release/RELEASE-7.3.0.md) · [Previous 7.2 publication record (JSON file)](https://github.com/ZMS-Labs/epistemic-skills/releases/download/v7.2.0/publication-receipt.json) · [Core Concepts](Core-Concepts)
+[8.0 release notes](https://github.com/ZMS-Labs/epistemic-skills/blob/v8.0.0/docs/release/RELEASE-8.0.0.md) · [8.0 publication record](https://github.com/ZMS-Labs/epistemic-skills/releases/download/v8.0.0/publication-receipt.json) · [Core Concepts](Core-Concepts)

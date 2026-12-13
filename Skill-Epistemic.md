@@ -18,4 +18,4 @@ Begin with the usage guide, then let the task determine which methods matter. Th
 
 [Start Here](Start-Here) · [Metacognate](Skill-Metacognate)
 
-[Read the canonical v7.3.0 method](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.3.0/plugins/epistemic-skills/skills/epistemic/SKILL.md) · [All methods](Skill-Catalog)
+[Read the canonical method](https://github.com/ZMS-Labs/epistemic-skills/blob/v8.0.0/plugins/epistemic-skills/skills/epistemic/SKILL.md) · [All methods](Skill-Catalog)

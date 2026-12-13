@@ -18,7 +18,7 @@ The central design problem is balancing adequate scrutiny with useful completion
 
 ### Why the boundaries matter
 
-A debugging method should return a cause, then let an already-authorized repair continue. A research method should produce evidence without quietly approving a design. A health report should preserve an inaccessible subject as unknown. A recorded decision should help future work without acting as permission.
+A debugging method should say what a probe ruled out. If several explanations survive, it should name the next check that can distinguish them. An already-authorized repair can continue once the evidence supports it. A research method should produce evidence without quietly approving a design. A health report should preserve an inaccessible subject as unknown. A recorded decision should help future work without acting as permission.
 
 Those separations make claims easier to challenge. They also provide stopping points: once the scoped question is answered, another pass needs a new reason.
 
@@ -28,4 +28,4 @@ Tests can check schemas, routing, refusal conditions, generated artifacts, and k
 
 The v7 comparison produced zero valid pairs, so nothing measured yet shows that v7 helps agents finish tasks more often. The table above gives the reason for each choice, and [Testing and Evaluations](Testing-and-Evaluations) has the evidence so far.
 
-For the source architecture and maintenance map, use [the maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/6f31811a173967568513d5deec316199c2df7669/docs/MAINTAINING.md). Canonical behavior remains defined by the [v7.3.0 skill tree](https://github.com/ZMS-Labs/epistemic-skills/blob/v7.3.0/plugins/epistemic-skills/skills).
+For the source architecture and maintenance map, use [the maintainer guide](https://github.com/ZMS-Labs/epistemic-skills/blob/5421d7c744d3e7faa557854d8eb8ebd4bbf1da75/docs/MAINTAINING.md). Each page in the [Skill Catalog](Skill-Catalog) links to its canonical instructions.
